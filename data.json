@@ -1,309 +1,9 @@
 {
- "maj": "2026-12-05T14:34",
+ "maj": "2026-12-06T14:33",
  "problemes": [
-  "La Clef : aucune séance récupérée",
-  "Le Champo : 503 Server Error: Service Unavailable for url: https://www.offi.fr/cinema/champo-1755.html"
+  "La Clef : aucune séance récupérée"
  ],
  "seances": [
-  {
-   "cine": "Filmothèque",
-   "salle": "Salle Marilyn",
-   "date": "2026-12-05",
-   "heure": "13:30",
-   "titre": "LE FLEUVE",
-   "annee": "1951",
-   "duree": "1h39",
-   "cycle": "",
-   "note": "",
-   "image": "https://lafilmotheque.fr/v4/content/uploads/2017/03/Le-Fleuve-360x480.jpg",
-   "url": "https://lafilmotheque.fr/films/le-fleuve/"
-  },
-  {
-   "cine": "Filmothèque",
-   "salle": "Salle Audrey",
-   "date": "2026-12-05",
-   "heure": "13:30",
-   "titre": "Mort à Venise",
-   "annee": "1971",
-   "duree": "2h11",
-   "cycle": "",
-   "note": "",
-   "image": "https://lafilmotheque.fr/v4/content/uploads/2019/03/Mort-a-Venise-Affiche-conforme-fonce-scaled-366x480.jpg",
-   "url": "https://lafilmotheque.fr/films/mort-a-venise/"
-  },
-  {
-   "cine": "Panthéon",
-   "salle": "",
-   "date": "2026-12-05",
-   "heure": "13:30",
-   "titre": "27 ans et demi",
-   "annee": "",
-   "duree": "1h28",
-   "cycle": "Drame",
-   "note": "",
-   "image": "https://files.offi.fr/evenement/108656/images/120/5fa8d12f88460da23d4a4442ae60184d.jpg",
-   "url": "https://www.offi.fr/cinema/evenement/27-ans-et-demi-108656.html"
-  },
-  {
-   "cine": "Épée de Bois",
-   "salle": "",
-   "date": "2026-12-05",
-   "heure": "13:30",
-   "titre": "De la Comédie-Française",
-   "annee": "",
-   "duree": "1h15",
-   "cycle": "Comédie",
-   "note": "",
-   "image": "https://files.offi.fr/evenement/106794/images/120/3b914edbd1b237bba1788a3d54b6968e.jpeg",
-   "url": "https://www.offi.fr/cinema/evenement/de-la-comedie-francaise-106794.html"
-  },
-  {
-   "cine": "Épée de Bois",
-   "salle": "",
-   "date": "2026-12-05",
-   "heure": "13:30",
-   "titre": "Garance",
-   "annee": "",
-   "duree": "1h45",
-   "cycle": "Drame",
-   "note": "",
-   "image": "https://files.offi.fr/evenement/107782/images/120/ee89b54d4f42da57f325c0c24e12c91f.jpg",
-   "url": "https://www.offi.fr/cinema/evenement/garance-107782.html"
-  },
-  {
-   "cine": "Épée de Bois",
-   "salle": "",
-   "date": "2026-12-05",
-   "heure": "15:10",
-   "titre": "Moulin",
-   "annee": "",
-   "duree": "2h14",
-   "cycle": "mardi 17h40 : version française sous-titrée",
-   "note": "",
-   "image": "https://files.offi.fr/evenement/108208/images/120/7a92f2c96262ea57fef7ca1b7793e0e2.jpg",
-   "url": "https://www.offi.fr/cinema/evenement/moulin-108208.html"
-  },
-  {
-   "cine": "Panthéon",
-   "salle": "",
-   "date": "2026-12-05",
-   "heure": "15:15",
-   "titre": "27 ans et demi",
-   "annee": "",
-   "duree": "1h28",
-   "cycle": "Drame",
-   "note": "",
-   "image": "https://files.offi.fr/evenement/108656/images/120/5fa8d12f88460da23d4a4442ae60184d.jpg",
-   "url": "https://www.offi.fr/cinema/evenement/27-ans-et-demi-108656.html"
-  },
-  {
-   "cine": "Filmothèque",
-   "salle": "Salle Marilyn",
-   "date": "2026-12-05",
-   "heure": "15:30",
-   "titre": "L'IMPÉRATRICE ROUGE",
-   "annee": "1934",
-   "duree": "1h45",
-   "cycle": "Marlene dietrich : quand la femme prend le pouvoir",
-   "note": "",
-   "image": "https://lafilmotheque.fr/v4/content/uploads/2025/03/IMPERATRICE-ROUGE-affiche-321x480.jpg",
-   "url": "https://lafilmotheque.fr/films/limperatrice-rouge/"
-  },
-  {
-   "cine": "Épée de Bois",
-   "salle": "",
-   "date": "2026-12-05",
-   "heure": "15:50",
-   "titre": "Notre salut",
-   "annee": "",
-   "duree": "2h35",
-   "cycle": "Historique",
-   "note": "",
-   "image": "https://files.offi.fr/evenement/107839/images/120/980328359bdb83e1a60755105f7e171a.jpg",
-   "url": "https://www.offi.fr/cinema/evenement/notre-salut-107839.html"
-  },
-  {
-   "cine": "Filmothèque",
-   "salle": "Salle Audrey",
-   "date": "2026-12-05",
-   "heure": "15:55",
-   "titre": "Douze Hommes en Colère",
-   "annee": "1957",
-   "duree": "1h35",
-   "cycle": "",
-   "note": "",
-   "image": "https://lafilmotheque.fr/v4/content/uploads/2024/01/6ry3ihhtctwr4dgxai8lopls6bs-869-320x480.jpg",
-   "url": "https://lafilmotheque.fr/films/douze-hommes-en-colere/"
-  },
-  {
-   "cine": "Panthéon",
-   "salle": "",
-   "date": "2026-12-05",
-   "heure": "17:00",
-   "titre": "Fjord",
-   "annee": "",
-   "duree": "2h26",
-   "cycle": "Drame",
-   "note": "VO",
-   "image": "https://files.offi.fr/evenement/107399/images/120/a7e7b61e5bd13db23e215ccbc04ae013.jpg",
-   "url": "https://www.offi.fr/cinema/evenement/fjord-107399.html"
-  },
-  {
-   "cine": "Filmothèque",
-   "salle": "Salle Marilyn",
-   "date": "2026-12-05",
-   "heure": "17:30",
-   "titre": "Blow Up",
-   "annee": "1967",
-   "duree": "1h51",
-   "cycle": "",
-   "note": "",
-   "image": "https://lafilmotheque.fr/v4/content/uploads/2014/04/blow-up-pt.jpg",
-   "url": "https://lafilmotheque.fr/films/blow-up/"
-  },
-  {
-   "cine": "Filmothèque",
-   "salle": "Salle Audrey",
-   "date": "2026-12-05",
-   "heure": "17:40",
-   "titre": "The Tree of Life",
-   "annee": "2011",
-   "duree": "2h18",
-   "cycle": "",
-   "note": "",
-   "image": "https://lafilmotheque.fr/v4/content/uploads/2017/07/19704053-360x480.jpg",
-   "url": "https://lafilmotheque.fr/films/the-tree-of-life/"
-  },
-  {
-   "cine": "Épée de Bois",
-   "salle": "",
-   "date": "2026-12-05",
-   "heure": "17:50",
-   "titre": "Les Braves (Coward)",
-   "annee": "",
-   "duree": "2h08",
-   "cycle": "Drame",
-   "note": "",
-   "image": "https://files.offi.fr/evenement/108494/images/120/3fc8392c8612dc9aecd1a0ab2bac1b1f.jpg",
-   "url": "https://www.offi.fr/cinema/evenement/les-braves-coward-108494.html"
-  },
-  {
-   "cine": "Épée de Bois",
-   "salle": "",
-   "date": "2026-12-05",
-   "heure": "19:00",
-   "titre": "Ce qui nous mène à toi",
-   "annee": "",
-   "duree": "1h36",
-   "cycle": "Drame",
-   "note": "",
-   "image": "https://files.offi.fr/evenement/108400/images/120/df907f601958592486f0172b40784566.jpg",
-   "url": "https://www.offi.fr/cinema/evenement/ce-qui-nous-mene-a-toi-108400.html"
-  },
-  {
-   "cine": "Filmothèque",
-   "salle": "Salle Marilyn",
-   "date": "2026-12-05",
-   "heure": "19:40",
-   "titre": "Les Anges déchus",
-   "annee": "1995",
-   "duree": "1h39",
-   "cycle": "",
-   "note": "",
-   "image": "https://lafilmotheque.fr/v4/content/uploads/2019/07/FALLEN-ANGELS-AFF-352x480.jpg",
-   "url": "https://lafilmotheque.fr/films/les-anges-dechus/"
-  },
-  {
-   "cine": "Panthéon",
-   "salle": "",
-   "date": "2026-12-05",
-   "heure": "19:45",
-   "titre": "27 ans et demi",
-   "annee": "",
-   "duree": "1h28",
-   "cycle": "Drame",
-   "note": "",
-   "image": "https://files.offi.fr/evenement/108656/images/120/5fa8d12f88460da23d4a4442ae60184d.jpg",
-   "url": "https://www.offi.fr/cinema/evenement/27-ans-et-demi-108656.html"
-  },
-  {
-   "cine": "Filmothèque",
-   "salle": "Salle Audrey",
-   "date": "2026-12-05",
-   "heure": "20:10",
-   "titre": "Taxi Driver",
-   "annee": "1976",
-   "duree": "1h55",
-   "cycle": "TAXI DRIVER DE MARTIN SCORSESE EN RéEDITION 4K",
-   "note": "",
-   "image": "https://lafilmotheque.fr/v4/content/uploads/2015/01/affiche-Taxi-Driver-1976-1-346x480.jpg",
-   "url": "https://lafilmotheque.fr/films/taxi-driver/"
-  },
-  {
-   "cine": "Épée de Bois",
-   "salle": "",
-   "date": "2026-12-05",
-   "heure": "20:20",
-   "titre": "The Holiday",
-   "annee": "",
-   "duree": "2h11",
-   "cycle": "Comédie",
-   "note": "VO",
-   "image": "https://files.offi.fr/evenement/13128/images/120/1231432372564.jpg",
-   "url": "https://www.offi.fr/cinema/evenement/the-holiday-13128.html"
-  },
-  {
-   "cine": "Épée de Bois",
-   "salle": "",
-   "date": "2026-12-05",
-   "heure": "21:00",
-   "titre": "Irish Travellers",
-   "annee": "",
-   "duree": "1h36",
-   "cycle": "Documentaire",
-   "note": "VO",
-   "image": "https://files.offi.fr/evenement/108164/images/120/e2faa01e83bb85a78d7a6af2db615849.jpeg",
-   "url": "https://www.offi.fr/cinema/evenement/irish-travellers-108164.html"
-  },
-  {
-   "cine": "Panthéon",
-   "salle": "",
-   "date": "2026-12-05",
-   "heure": "21:30",
-   "titre": "Kaboom",
-   "annee": "",
-   "duree": "1h26",
-   "cycle": "Comédie",
-   "note": "",
-   "image": "https://files.offi.fr/evenement/38606/images/120/1286180342472.jpg",
-   "url": "https://www.offi.fr/cinema/evenement/kaboom-38606.html"
-  },
-  {
-   "cine": "Filmothèque",
-   "salle": "Salle Marilyn",
-   "date": "2026-12-05",
-   "heure": "21:40",
-   "titre": "Matrix",
-   "annee": "1999",
-   "duree": "2h16",
-   "cycle": "",
-   "note": "",
-   "image": "https://lafilmotheque.fr/v4/content/uploads/2021/12/Matrix-352x480.jpg",
-   "url": "https://lafilmotheque.fr/films/matrix/"
-  },
-  {
-   "cine": "Filmothèque",
-   "salle": "Salle Audrey",
-   "date": "2026-12-05",
-   "heure": "22:15",
-   "titre": "Memento",
-   "annee": "2000",
-   "duree": "1h56",
-   "cycle": "",
-   "note": "",
-   "image": "https://lafilmotheque.fr/v4/content/uploads/2020/08/memento-325x480.jpg",
-   "url": "https://lafilmotheque.fr/films/memento/"
-  },
   {
    "cine": "Épée de Bois",
    "salle": "",
@@ -329,6 +29,32 @@
    "note": "VO",
    "image": "https://files.offi.fr/evenement/8390/images/120/40946dff8fcc1af4e848790426858dc3.jpg",
    "url": "https://www.offi.fr/cinema/evenement/die-hard-1-piege-de-cristal-8390.html"
+  },
+  {
+   "cine": "Le Champo",
+   "salle": "",
+   "date": "2026-12-06",
+   "heure": "11:00",
+   "titre": "Bully",
+   "annee": "",
+   "duree": "1h51",
+   "cycle": "avec Pauline Jannon",
+   "note": "VO",
+   "image": "https://files.offi.fr/evenement/4218/images/120/1231432357274.jpg",
+   "url": "https://www.offi.fr/cinema/evenement/bully-4218.html"
+  },
+  {
+   "cine": "Le Champo",
+   "salle": "",
+   "date": "2026-12-06",
+   "heure": "11:50",
+   "titre": "1984",
+   "annee": "",
+   "duree": "1h53",
+   "cycle": "Science-fiction",
+   "note": "VO (mercredi 20h : rencontre débat 1984 Joel Chapron , vendredi 19h30 : présentation par Vanessa Codaccioni, dimanche 16h30 : présentation 1984 Isabelle Jarry, mardi 20h : rencontre de L’Histoir",
+   "image": "https://files.offi.fr/evenement/108663/images/120/5dc90f193f030b50c247bc8f01ebed3d.jpg",
+   "url": "https://www.offi.fr/cinema/evenement/1984-version-restauree-108663.html"
   },
   {
    "cine": "Épée de Bois",
@@ -370,6 +96,19 @@
    "url": "https://lafilmotheque.fr/films/les-banshees-dinisherin/"
   },
   {
+   "cine": "Le Champo",
+   "salle": "",
+   "date": "2026-12-06",
+   "heure": "14:00",
+   "titre": "Espoir",
+   "annee": "",
+   "duree": "1h28",
+   "cycle": "Drame",
+   "note": "VO",
+   "image": "https://files.offi.fr/evenement/9872/images/120/cb4e75083bd7498c8b823b907c9f39b5.jpg",
+   "url": "https://www.offi.fr/cinema/evenement/espoir-9872.html"
+  },
+  {
    "cine": "Panthéon",
    "salle": "",
    "date": "2026-12-06",
@@ -381,6 +120,19 @@
    "note": "",
    "image": "https://files.offi.fr/evenement/108656/images/120/5fa8d12f88460da23d4a4442ae60184d.jpg",
    "url": "https://www.offi.fr/cinema/evenement/27-ans-et-demi-108656.html"
+  },
+  {
+   "cine": "Le Champo",
+   "salle": "",
+   "date": "2026-12-06",
+   "heure": "14:20",
+   "titre": "1984",
+   "annee": "",
+   "duree": "1h53",
+   "cycle": "Science-fiction",
+   "note": "VO (mercredi 20h : rencontre débat 1984 Joel Chapron , vendredi 19h30 : présentation par Vanessa Codaccioni, dimanche 16h30 : présentation 1984 Isabelle Jarry, mardi 20h : rencontre de L’Histoir",
+   "image": "https://files.offi.fr/evenement/108663/images/120/5dc90f193f030b50c247bc8f01ebed3d.jpg",
+   "url": "https://www.offi.fr/cinema/evenement/1984-version-restauree-108663.html"
   },
   {
    "cine": "Épée de Bois",
@@ -435,6 +187,19 @@
    "url": "https://lafilmotheque.fr/films/a-lest-deden/"
   },
   {
+   "cine": "Le Champo",
+   "salle": "",
+   "date": "2026-12-06",
+   "heure": "15:40",
+   "titre": "Espoir",
+   "annee": "",
+   "duree": "1h28",
+   "cycle": "Drame",
+   "note": "VO",
+   "image": "https://files.offi.fr/evenement/9872/images/120/cb4e75083bd7498c8b823b907c9f39b5.jpg",
+   "url": "https://www.offi.fr/cinema/evenement/espoir-9872.html"
+  },
+  {
    "cine": "Panthéon",
    "salle": "",
    "date": "2026-12-06",
@@ -448,6 +213,19 @@
    "url": "https://www.offi.fr/cinema/evenement/fjord-107399.html"
   },
   {
+   "cine": "Le Champo",
+   "salle": "",
+   "date": "2026-12-06",
+   "heure": "16:30",
+   "titre": "1984",
+   "annee": "",
+   "duree": "1h53",
+   "cycle": "Science-fiction",
+   "note": "VO (mercredi 20h : rencontre débat 1984 Joel Chapron , vendredi 19h30 : présentation par Vanessa Codaccioni, dimanche 16h30 : présentation 1984 Isabelle Jarry, mardi 20h : rencontre de L’Histoir",
+   "image": "https://files.offi.fr/evenement/108663/images/120/5dc90f193f030b50c247bc8f01ebed3d.jpg",
+   "url": "https://www.offi.fr/cinema/evenement/1984-version-restauree-108663.html"
+  },
+  {
    "cine": "Filmothèque",
    "salle": "Salle Marilyn",
    "date": "2026-12-06",
@@ -459,6 +237,19 @@
    "note": "",
    "image": "https://lafilmotheque.fr/v4/content/uploads/2024/04/da2a0a82b974d4ae9e15fe758e2a1af7-333x480.jpg",
    "url": "https://lafilmotheque.fr/films/incendies/"
+  },
+  {
+   "cine": "Le Champo",
+   "salle": "",
+   "date": "2026-12-06",
+   "heure": "17:15",
+   "titre": "Le Labyrinthe de Pan",
+   "annee": "",
+   "duree": "1h52",
+   "cycle": "Fantastique",
+   "note": "VO",
+   "image": "https://files.offi.fr/evenement/15377/images/120/dae9f8d67ec4b16b0e2bbd97e3cc089e.jpg",
+   "url": "https://www.offi.fr/cinema/evenement/le-labyrinthe-de-pan-15377.html"
   },
   {
    "cine": "Épée de Bois",
@@ -513,6 +304,19 @@
    "url": "https://www.offi.fr/cinema/evenement/27-ans-et-demi-108656.html"
   },
   {
+   "cine": "Le Champo",
+   "salle": "",
+   "date": "2026-12-06",
+   "heure": "18:50",
+   "titre": "1984",
+   "annee": "",
+   "duree": "1h53",
+   "cycle": "Science-fiction",
+   "note": "VO (mercredi 20h : rencontre débat 1984 Joel Chapron , vendredi 19h30 : présentation par Vanessa Codaccioni, dimanche 16h30 : présentation 1984 Isabelle Jarry, mardi 20h : rencontre de L’Histoir",
+   "image": "https://files.offi.fr/evenement/108663/images/120/5dc90f193f030b50c247bc8f01ebed3d.jpg",
+   "url": "https://www.offi.fr/cinema/evenement/1984-version-restauree-108663.html"
+  },
+  {
    "cine": "Filmothèque",
    "salle": "Salle Marilyn",
    "date": "2026-12-06",
@@ -524,6 +328,19 @@
    "note": "",
    "image": "https://lafilmotheque.fr/v4/content/uploads/2019/10/lost-in-translation-affiche.jpg",
    "url": "https://lafilmotheque.fr/films/lost-in-translation/"
+  },
+  {
+   "cine": "Le Champo",
+   "salle": "",
+   "date": "2026-12-06",
+   "heure": "19:30",
+   "titre": "Espoir",
+   "annee": "",
+   "duree": "1h28",
+   "cycle": "Drame",
+   "note": "VO",
+   "image": "https://files.offi.fr/evenement/9872/images/120/cb4e75083bd7498c8b823b907c9f39b5.jpg",
+   "url": "https://www.offi.fr/cinema/evenement/espoir-9872.html"
   },
   {
    "cine": "Filmothèque",
@@ -565,6 +382,19 @@
    "url": "https://www.offi.fr/cinema/evenement/27-ans-et-demi-108656.html"
   },
   {
+   "cine": "Le Champo",
+   "salle": "",
+   "date": "2026-12-06",
+   "heure": "21:00",
+   "titre": "1984",
+   "annee": "",
+   "duree": "1h53",
+   "cycle": "Science-fiction",
+   "note": "VO (mercredi 20h : rencontre débat 1984 Joel Chapron , vendredi 19h30 : présentation par Vanessa Codaccioni, dimanche 16h30 : présentation 1984 Isabelle Jarry, mardi 20h : rencontre de L’Histoir",
+   "image": "https://files.offi.fr/evenement/108663/images/120/5dc90f193f030b50c247bc8f01ebed3d.jpg",
+   "url": "https://www.offi.fr/cinema/evenement/1984-version-restauree-108663.html"
+  },
+  {
    "cine": "Épée de Bois",
    "salle": "",
    "date": "2026-12-06",
@@ -576,6 +406,19 @@
    "note": "",
    "image": "https://files.offi.fr/evenement/106794/images/120/3b914edbd1b237bba1788a3d54b6968e.jpeg",
    "url": "https://www.offi.fr/cinema/evenement/de-la-comedie-francaise-106794.html"
+  },
+  {
+   "cine": "Le Champo",
+   "salle": "",
+   "date": "2026-12-06",
+   "heure": "21:05",
+   "titre": "Paris, Texas",
+   "annee": "",
+   "duree": "2h27",
+   "cycle": "Comédie dramatique",
+   "note": "VO",
+   "image": "https://files.offi.fr/evenement/20004/images/120/5840d3bce178077c1dc01020635f3b97.jpg",
+   "url": "https://www.offi.fr/cinema/evenement/paris-texas-20004.html"
   },
   {
    "cine": "Filmothèque",
@@ -602,6 +445,32 @@
    "note": "",
    "image": "https://lafilmotheque.fr/v4/content/uploads/2026/04/The-chaser-affiche.jpg",
    "url": "https://lafilmotheque.fr/films/the-chaser/"
+  },
+  {
+   "cine": "Le Champo",
+   "salle": "",
+   "date": "2026-12-07",
+   "heure": "11:45",
+   "titre": "1984",
+   "annee": "",
+   "duree": "1h53",
+   "cycle": "Science-fiction",
+   "note": "VO (mercredi 20h : rencontre débat 1984 Joel Chapron , vendredi 19h30 : présentation par Vanessa Codaccioni, dimanche 16h30 : présentation 1984 Isabelle Jarry, mardi 20h : rencontre de L’Histoir",
+   "image": "https://files.offi.fr/evenement/108663/images/120/5dc90f193f030b50c247bc8f01ebed3d.jpg",
+   "url": "https://www.offi.fr/cinema/evenement/1984-version-restauree-108663.html"
+  },
+  {
+   "cine": "Le Champo",
+   "salle": "",
+   "date": "2026-12-07",
+   "heure": "12:10",
+   "titre": "Espoir",
+   "annee": "",
+   "duree": "1h28",
+   "cycle": "Drame",
+   "note": "VO",
+   "image": "https://files.offi.fr/evenement/9872/images/120/cb4e75083bd7498c8b823b907c9f39b5.jpg",
+   "url": "https://www.offi.fr/cinema/evenement/espoir-9872.html"
   },
   {
    "cine": "Épée de Bois",
@@ -656,6 +525,32 @@
    "url": "https://www.offi.fr/cinema/evenement/moulin-108208.html"
   },
   {
+   "cine": "Le Champo",
+   "salle": "",
+   "date": "2026-12-07",
+   "heure": "13:50",
+   "titre": "1984",
+   "annee": "",
+   "duree": "1h53",
+   "cycle": "Science-fiction",
+   "note": "VO (mercredi 20h : rencontre débat 1984 Joel Chapron , vendredi 19h30 : présentation par Vanessa Codaccioni, dimanche 16h30 : présentation 1984 Isabelle Jarry, mardi 20h : rencontre de L’Histoir",
+   "image": "https://files.offi.fr/evenement/108663/images/120/5dc90f193f030b50c247bc8f01ebed3d.jpg",
+   "url": "https://www.offi.fr/cinema/evenement/1984-version-restauree-108663.html"
+  },
+  {
+   "cine": "Le Champo",
+   "salle": "",
+   "date": "2026-12-07",
+   "heure": "14:00",
+   "titre": "Espoir",
+   "annee": "",
+   "duree": "1h28",
+   "cycle": "Drame",
+   "note": "VO",
+   "image": "https://files.offi.fr/evenement/9872/images/120/cb4e75083bd7498c8b823b907c9f39b5.jpg",
+   "url": "https://www.offi.fr/cinema/evenement/espoir-9872.html"
+  },
+  {
    "cine": "Panthéon",
    "salle": "",
    "date": "2026-12-07",
@@ -695,6 +590,19 @@
    "url": "https://lafilmotheque.fr/films/des-filles-disparaissent/"
   },
   {
+   "cine": "Le Champo",
+   "salle": "",
+   "date": "2026-12-07",
+   "heure": "15:55",
+   "titre": "1984",
+   "annee": "",
+   "duree": "1h53",
+   "cycle": "Science-fiction",
+   "note": "VO (mercredi 20h : rencontre débat 1984 Joel Chapron , vendredi 19h30 : présentation par Vanessa Codaccioni, dimanche 16h30 : présentation 1984 Isabelle Jarry, mardi 20h : rencontre de L’Histoir",
+   "image": "https://files.offi.fr/evenement/108663/images/120/5dc90f193f030b50c247bc8f01ebed3d.jpg",
+   "url": "https://www.offi.fr/cinema/evenement/1984-version-restauree-108663.html"
+  },
+  {
    "cine": "Filmothèque",
    "salle": "Salle Audrey",
    "date": "2026-12-07",
@@ -706,6 +614,19 @@
    "note": "",
    "image": "https://lafilmotheque.fr/v4/content/uploads/2026/09/FEMME-PANTIN-affiche-321x480.jpg",
    "url": "https://lafilmotheque.fr/films/la-femme-et-le-pantin-the-devil-is-a-woman/"
+  },
+  {
+   "cine": "Le Champo",
+   "salle": "",
+   "date": "2026-12-07",
+   "heure": "16:00",
+   "titre": "Espoir",
+   "annee": "",
+   "duree": "1h28",
+   "cycle": "Drame",
+   "note": "VO",
+   "image": "https://files.offi.fr/evenement/9872/images/120/cb4e75083bd7498c8b823b907c9f39b5.jpg",
+   "url": "https://www.offi.fr/cinema/evenement/espoir-9872.html"
   },
   {
    "cine": "Épée de Bois",
@@ -773,6 +694,32 @@
    "url": "https://lafilmotheque.fr/films/la-nuit-nous-appartient/"
   },
   {
+   "cine": "Le Champo",
+   "salle": "",
+   "date": "2026-12-07",
+   "heure": "17:40",
+   "titre": "1984",
+   "annee": "",
+   "duree": "1h53",
+   "cycle": "Science-fiction",
+   "note": "VO (mercredi 20h : rencontre débat 1984 Joel Chapron , vendredi 19h30 : présentation par Vanessa Codaccioni, dimanche 16h30 : présentation 1984 Isabelle Jarry, mardi 20h : rencontre de L’Histoir",
+   "image": "https://files.offi.fr/evenement/108663/images/120/5dc90f193f030b50c247bc8f01ebed3d.jpg",
+   "url": "https://www.offi.fr/cinema/evenement/1984-version-restauree-108663.html"
+  },
+  {
+   "cine": "Le Champo",
+   "salle": "",
+   "date": "2026-12-07",
+   "heure": "18:00",
+   "titre": "Espoir",
+   "annee": "",
+   "duree": "1h28",
+   "cycle": "Drame",
+   "note": "VO",
+   "image": "https://files.offi.fr/evenement/9872/images/120/cb4e75083bd7498c8b823b907c9f39b5.jpg",
+   "url": "https://www.offi.fr/cinema/evenement/espoir-9872.html"
+  },
+  {
    "cine": "Panthéon",
    "salle": "",
    "date": "2026-12-07",
@@ -838,6 +785,19 @@
    "url": "https://www.offi.fr/cinema/evenement/notre-salut-107839.html"
   },
   {
+   "cine": "Le Champo",
+   "salle": "",
+   "date": "2026-12-07",
+   "heure": "20:00",
+   "titre": "L'Enfant sauvage",
+   "annee": "",
+   "duree": "1h23",
+   "cycle": "avec Marie Gil",
+   "note": "VO",
+   "image": "https://files.offi.fr/evenement/9494/images/120/2cfbcb24d79cdcd63293ebd350d2063f.jpg",
+   "url": "https://www.offi.fr/cinema/evenement/lenfant-sauvage-9494.html"
+  },
+  {
    "cine": "Panthéon",
    "salle": "",
    "date": "2026-12-07",
@@ -875,6 +835,32 @@
    "note": "",
    "image": "https://lafilmotheque.fr/v4/content/uploads/2021/10/La-grande-belleza-aff-285x380-1.jpg",
    "url": "https://lafilmotheque.fr/films/la-grande-belleza/"
+  },
+  {
+   "cine": "Le Champo",
+   "salle": "",
+   "date": "2026-12-08",
+   "heure": "11:40",
+   "titre": "1984",
+   "annee": "",
+   "duree": "1h53",
+   "cycle": "Science-fiction",
+   "note": "VO (mercredi 20h : rencontre débat 1984 Joel Chapron , vendredi 19h30 : présentation par Vanessa Codaccioni, dimanche 16h30 : présentation 1984 Isabelle Jarry, mardi 20h : rencontre de L’Histoir",
+   "image": "https://files.offi.fr/evenement/108663/images/120/5dc90f193f030b50c247bc8f01ebed3d.jpg",
+   "url": "https://www.offi.fr/cinema/evenement/1984-version-restauree-108663.html"
+  },
+  {
+   "cine": "Le Champo",
+   "salle": "",
+   "date": "2026-12-08",
+   "heure": "11:45",
+   "titre": "Le Labyrinthe de Pan",
+   "annee": "",
+   "duree": "1h52",
+   "cycle": "Fantastique",
+   "note": "VO",
+   "image": "https://files.offi.fr/evenement/15377/images/120/dae9f8d67ec4b16b0e2bbd97e3cc089e.jpg",
+   "url": "https://www.offi.fr/cinema/evenement/le-labyrinthe-de-pan-15377.html"
   },
   {
    "cine": "Épée de Bois",
@@ -929,6 +915,32 @@
    "url": "https://lafilmotheque.fr/films/bunny-lake-a-disparu/"
   },
   {
+   "cine": "Le Champo",
+   "salle": "",
+   "date": "2026-12-08",
+   "heure": "13:45",
+   "titre": "1984",
+   "annee": "",
+   "duree": "1h53",
+   "cycle": "Science-fiction",
+   "note": "VO (mercredi 20h : rencontre débat 1984 Joel Chapron , vendredi 19h30 : présentation par Vanessa Codaccioni, dimanche 16h30 : présentation 1984 Isabelle Jarry, mardi 20h : rencontre de L’Histoir",
+   "image": "https://files.offi.fr/evenement/108663/images/120/5dc90f193f030b50c247bc8f01ebed3d.jpg",
+   "url": "https://www.offi.fr/cinema/evenement/1984-version-restauree-108663.html"
+  },
+  {
+   "cine": "Le Champo",
+   "salle": "",
+   "date": "2026-12-08",
+   "heure": "14:00",
+   "titre": "Espoir",
+   "annee": "",
+   "duree": "1h28",
+   "cycle": "Drame",
+   "note": "VO",
+   "image": "https://files.offi.fr/evenement/9872/images/120/cb4e75083bd7498c8b823b907c9f39b5.jpg",
+   "url": "https://www.offi.fr/cinema/evenement/espoir-9872.html"
+  },
+  {
    "cine": "Panthéon",
    "salle": "",
    "date": "2026-12-08",
@@ -981,6 +993,32 @@
    "url": "https://lafilmotheque.fr/films/shanghai-express/"
   },
   {
+   "cine": "Le Champo",
+   "salle": "",
+   "date": "2026-12-08",
+   "heure": "15:40",
+   "titre": "Espoir",
+   "annee": "",
+   "duree": "1h28",
+   "cycle": "Drame",
+   "note": "VO",
+   "image": "https://files.offi.fr/evenement/9872/images/120/cb4e75083bd7498c8b823b907c9f39b5.jpg",
+   "url": "https://www.offi.fr/cinema/evenement/espoir-9872.html"
+  },
+  {
+   "cine": "Le Champo",
+   "salle": "",
+   "date": "2026-12-08",
+   "heure": "15:50",
+   "titre": "1984",
+   "annee": "",
+   "duree": "1h53",
+   "cycle": "Science-fiction",
+   "note": "VO (mercredi 20h : rencontre débat 1984 Joel Chapron , vendredi 19h30 : présentation par Vanessa Codaccioni, dimanche 16h30 : présentation 1984 Isabelle Jarry, mardi 20h : rencontre de L’Histoir",
+   "image": "https://files.offi.fr/evenement/108663/images/120/5dc90f193f030b50c247bc8f01ebed3d.jpg",
+   "url": "https://www.offi.fr/cinema/evenement/1984-version-restauree-108663.html"
+  },
+  {
    "cine": "Épée de Bois",
    "salle": "",
    "date": "2026-12-08",
@@ -1018,6 +1056,19 @@
    "note": "",
    "image": "https://lafilmotheque.fr/v4/content/uploads/2026/02/Punishment-park-affiche-360x480.jpg",
    "url": "https://lafilmotheque.fr/films/punishement-park/"
+  },
+  {
+   "cine": "Le Champo",
+   "salle": "",
+   "date": "2026-12-08",
+   "heure": "17:15",
+   "titre": "Raccrochez, c'est une erreur",
+   "annee": "",
+   "duree": "1h29",
+   "cycle": "Thriller",
+   "note": "VO",
+   "image": "https://files.offi.fr/evenement/22170/images/120/4f231037b72a495540786e5bdae5de2b.jpg",
+   "url": "https://www.offi.fr/cinema/evenement/raccrochez-cest-une-erreur-22170.html"
   },
   {
    "cine": "Filmothèque",
@@ -1059,6 +1110,19 @@
    "url": "https://www.offi.fr/cinema/evenement/27-ans-et-demi-108656.html"
   },
   {
+   "cine": "Le Champo",
+   "salle": "",
+   "date": "2026-12-08",
+   "heure": "17:55",
+   "titre": "1984",
+   "annee": "",
+   "duree": "1h53",
+   "cycle": "Science-fiction",
+   "note": "VO (mercredi 20h : rencontre débat 1984 Joel Chapron , vendredi 19h30 : présentation par Vanessa Codaccioni, dimanche 16h30 : présentation 1984 Isabelle Jarry, mardi 20h : rencontre de L’Histoir",
+   "image": "https://files.offi.fr/evenement/108663/images/120/5dc90f193f030b50c247bc8f01ebed3d.jpg",
+   "url": "https://www.offi.fr/cinema/evenement/1984-version-restauree-108663.html"
+  },
+  {
    "cine": "Épée de Bois",
    "salle": "",
    "date": "2026-12-08",
@@ -1072,6 +1136,19 @@
    "url": "https://www.offi.fr/cinema/evenement/ce-qui-nous-mene-a-toi-108400.html"
   },
   {
+   "cine": "Le Champo",
+   "salle": "",
+   "date": "2026-12-08",
+   "heure": "19:00",
+   "titre": "Espoir",
+   "annee": "",
+   "duree": "1h28",
+   "cycle": "Drame",
+   "note": "VO",
+   "image": "https://files.offi.fr/evenement/9872/images/120/cb4e75083bd7498c8b823b907c9f39b5.jpg",
+   "url": "https://www.offi.fr/cinema/evenement/espoir-9872.html"
+  },
+  {
    "cine": "Filmothèque",
    "salle": "Salle Audrey",
    "date": "2026-12-08",
@@ -1083,6 +1160,19 @@
    "note": "",
    "image": "https://lafilmotheque.fr/v4/content/uploads/2014/03/barry-lyndon-360x480.jpg",
    "url": "https://lafilmotheque.fr/films/barry-lyndon/"
+  },
+  {
+   "cine": "Le Champo",
+   "salle": "",
+   "date": "2026-12-08",
+   "heure": "20:00",
+   "titre": "1984",
+   "annee": "",
+   "duree": "1h53",
+   "cycle": "Science-fiction",
+   "note": "VO (mercredi 20h : rencontre débat 1984 Joel Chapron , vendredi 19h30 : présentation par Vanessa Codaccioni, dimanche 16h30 : présentation 1984 Isabelle Jarry, mardi 20h : rencontre de L’Histoir",
+   "image": "https://files.offi.fr/evenement/108663/images/120/5dc90f193f030b50c247bc8f01ebed3d.jpg",
+   "url": "https://www.offi.fr/cinema/evenement/1984-version-restauree-108663.html"
   },
   {
    "cine": "Panthéon",
@@ -1135,6 +1225,19 @@
    "note": "",
    "image": "https://files.offi.fr/evenement/108494/images/120/3fc8392c8612dc9aecd1a0ab2bac1b1f.jpg",
    "url": "https://www.offi.fr/cinema/evenement/les-braves-coward-108494.html"
+  },
+  {
+   "cine": "Le Champo",
+   "salle": "",
+   "date": "2026-12-08",
+   "heure": "20:35",
+   "titre": "Le Labyrinthe de Pan",
+   "annee": "",
+   "duree": "1h52",
+   "cycle": "Fantastique",
+   "note": "VO",
+   "image": "https://files.offi.fr/evenement/15377/images/120/dae9f8d67ec4b16b0e2bbd97e3cc089e.jpg",
+   "url": "https://www.offi.fr/cinema/evenement/le-labyrinthe-de-pan-15377.html"
   },
   {
    "cine": "Filmothèque",
@@ -1215,6 +1318,19 @@
    "url": "https://www.offi.fr/cinema/evenement/tout-ce-que-le-ciel-permet-26339.html"
   },
   {
+   "cine": "Le Champo",
+   "salle": "",
+   "date": "2026-12-11",
+   "heure": "19:30",
+   "titre": "1984",
+   "annee": "",
+   "duree": "1h53",
+   "cycle": "Science-fiction",
+   "note": "",
+   "image": "https://files.offi.fr/evenement/108663/images/120/5dc90f193f030b50c247bc8f01ebed3d.jpg",
+   "url": "https://www.offi.fr/cinema/evenement/1984-version-restauree-108663.html"
+  },
+  {
    "cine": "Épée de Bois",
    "salle": "",
    "date": "2026-12-11",
@@ -1226,6 +1342,71 @@
    "note": "",
    "image": "https://files.offi.fr/evenement/59397/images/120/4529913cd8316f4ec7fa1709bbd1296a.jpg",
    "url": "https://www.offi.fr/cinema/evenement/carol-59397.html"
+  },
+  {
+   "cine": "Le Champo",
+   "salle": "",
+   "date": "2026-12-12",
+   "heure": "17:00",
+   "titre": "La Garçonnière",
+   "annee": "",
+   "duree": "2h05",
+   "cycle": "Comédie",
+   "note": "",
+   "image": "https://files.offi.fr/evenement/11856/images/120/4eb90e29a8e807a1acf929832b97a738.jpg",
+   "url": "https://www.offi.fr/cinema/evenement/la-garconniere-11856.html"
+  },
+  {
+   "cine": "Épée de Bois",
+   "salle": "",
+   "date": "2026-12-13",
+   "heure": "10:30",
+   "titre": "Le Seigneur des anneaux : Les Deux Tours",
+   "annee": "",
+   "duree": "3h00",
+   "cycle": "Fantastique",
+   "note": "",
+   "image": "https://files.offi.fr/evenement/24038/images/120/f33525e8e9fd58e569828867afd45f2f.jpg",
+   "url": "https://www.offi.fr/cinema/evenement/le-seigneur-des-anneaux-les-deux-tours-24038.html"
+  },
+  {
+   "cine": "Épée de Bois",
+   "salle": "",
+   "date": "2026-12-13",
+   "heure": "10:45",
+   "titre": "Le Chant du Missouri",
+   "annee": "",
+   "duree": "1h53",
+   "cycle": "Film musical",
+   "note": "",
+   "image": "https://files.offi.fr/evenement/5221/images/120/36bd859c2d76475ac1f9d634fe32639e.jpeg",
+   "url": "https://www.offi.fr/cinema/evenement/le-chant-du-missouri-5221.html"
+  },
+  {
+   "cine": "Épée de Bois",
+   "salle": "",
+   "date": "2026-12-13",
+   "heure": "15:00",
+   "titre": "La Favorite",
+   "annee": "",
+   "duree": "2h00",
+   "cycle": "Drame",
+   "note": "",
+   "image": "https://files.offi.fr/evenement/70869/images/120/b3d5a4ac28d5e458135735eca89c42cd.jpg",
+   "url": "https://www.offi.fr/cinema/evenement/la-favorite-70869.html"
+  },
+  {
+   "cine": "Épée de Bois",
+   "salle": "",
+   "date": "2026-12-13",
+   "heure": "17:30",
+   "titre": "Charlie et la chocolaterie",
+   "annee": "",
+   "duree": "1h30",
+   "cycle": "Comédie",
+   "note": "",
+   "image": "https://files.offi.fr/evenement/5297/images/120/0e2b1fcac1f29408e3de9043af67cf7a.jpg",
+   "url": "https://www.offi.fr/cinema/evenement/charlie-et-la-chocolaterie-5297.html"
   }
  ]
 }
