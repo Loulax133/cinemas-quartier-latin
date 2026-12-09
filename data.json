@@ -1,438 +1,9 @@
 {
- "maj": "2026-12-08T16:57",
+ "maj": "2026-12-09T19:11",
  "problemes": [
   "La Clef : aucune séance récupérée"
  ],
  "seances": [
-  {
-   "cine": "Le Champo",
-   "salle": "",
-   "date": "2026-12-08",
-   "heure": "11:40",
-   "titre": "1984",
-   "annee": "",
-   "duree": "1h53",
-   "cycle": "Science-fiction",
-   "note": "VO (mercredi 20h : rencontre débat 1984 Joel Chapron , vendredi 19h30 : présentation par Vanessa Codaccioni, dimanche 16h30 : présentation 1984 Isabelle Jarry, mardi 20h : rencontre de L’Histoir",
-   "image": "https://files.offi.fr/evenement/108663/images/120/5dc90f193f030b50c247bc8f01ebed3d.jpg",
-   "url": "https://www.offi.fr/cinema/evenement/1984-version-restauree-108663.html"
-  },
-  {
-   "cine": "Le Champo",
-   "salle": "",
-   "date": "2026-12-08",
-   "heure": "11:45",
-   "titre": "Le Labyrinthe de Pan",
-   "annee": "",
-   "duree": "1h52",
-   "cycle": "Fantastique",
-   "note": "VO",
-   "image": "https://files.offi.fr/evenement/15377/images/120/dae9f8d67ec4b16b0e2bbd97e3cc089e.jpg",
-   "url": "https://www.offi.fr/cinema/evenement/le-labyrinthe-de-pan-15377.html"
-  },
-  {
-   "cine": "Épée de Bois",
-   "salle": "",
-   "date": "2026-12-08",
-   "heure": "12:40",
-   "titre": "Notre salut",
-   "annee": "",
-   "duree": "2h35",
-   "cycle": "Historique",
-   "note": "",
-   "image": "https://files.offi.fr/evenement/107839/images/120/980328359bdb83e1a60755105f7e171a.jpg",
-   "url": "https://www.offi.fr/cinema/evenement/notre-salut-107839.html"
-  },
-  {
-   "cine": "Épée de Bois",
-   "salle": "",
-   "date": "2026-12-08",
-   "heure": "13:00",
-   "titre": "Irish Travellers",
-   "annee": "",
-   "duree": "1h36",
-   "cycle": "Documentaire",
-   "note": "VO",
-   "image": "https://files.offi.fr/evenement/108164/images/120/e2faa01e83bb85a78d7a6af2db615849.jpeg",
-   "url": "https://www.offi.fr/cinema/evenement/irish-travellers-108164.html"
-  },
-  {
-   "cine": "Filmothèque",
-   "salle": "Salle Marilyn",
-   "date": "2026-12-08",
-   "heure": "13:30",
-   "titre": "Point limite",
-   "annee": "1964",
-   "duree": "1h52",
-   "cycle": "",
-   "note": "",
-   "image": "https://lafilmotheque.fr/v4/content/uploads/2025/02/point_limite-359x480.webp",
-   "url": "https://lafilmotheque.fr/films/point-limite/"
-  },
-  {
-   "cine": "Filmothèque",
-   "salle": "Salle Audrey",
-   "date": "2026-12-08",
-   "heure": "13:30",
-   "titre": "Bunny Lake a disparu",
-   "annee": "1965",
-   "duree": "1h47",
-   "cycle": "",
-   "note": "",
-   "image": "https://lafilmotheque.fr/v4/content/uploads/2014/07/bunny-lake-a-disparu-bunny-lake-is-missing-324x480.jpg",
-   "url": "https://lafilmotheque.fr/films/bunny-lake-a-disparu/"
-  },
-  {
-   "cine": "Le Champo",
-   "salle": "",
-   "date": "2026-12-08",
-   "heure": "13:45",
-   "titre": "1984",
-   "annee": "",
-   "duree": "1h53",
-   "cycle": "Science-fiction",
-   "note": "VO (mercredi 20h : rencontre débat 1984 Joel Chapron , vendredi 19h30 : présentation par Vanessa Codaccioni, dimanche 16h30 : présentation 1984 Isabelle Jarry, mardi 20h : rencontre de L’Histoir",
-   "image": "https://files.offi.fr/evenement/108663/images/120/5dc90f193f030b50c247bc8f01ebed3d.jpg",
-   "url": "https://www.offi.fr/cinema/evenement/1984-version-restauree-108663.html"
-  },
-  {
-   "cine": "Le Champo",
-   "salle": "",
-   "date": "2026-12-08",
-   "heure": "14:00",
-   "titre": "Espoir",
-   "annee": "",
-   "duree": "1h28",
-   "cycle": "Drame",
-   "note": "VO",
-   "image": "https://files.offi.fr/evenement/9872/images/120/cb4e75083bd7498c8b823b907c9f39b5.jpg",
-   "url": "https://www.offi.fr/cinema/evenement/espoir-9872.html"
-  },
-  {
-   "cine": "Panthéon",
-   "salle": "",
-   "date": "2026-12-08",
-   "heure": "14:15",
-   "titre": "27 ans et demi",
-   "annee": "",
-   "duree": "1h28",
-   "cycle": "Drame",
-   "note": "",
-   "image": "https://files.offi.fr/evenement/108656/images/120/5fa8d12f88460da23d4a4442ae60184d.jpg",
-   "url": "https://www.offi.fr/cinema/evenement/27-ans-et-demi-108656.html"
-  },
-  {
-   "cine": "Épée de Bois",
-   "salle": "",
-   "date": "2026-12-08",
-   "heure": "15:00",
-   "titre": "The Holiday",
-   "annee": "",
-   "duree": "2h11",
-   "cycle": "Comédie",
-   "note": "VO",
-   "image": "https://files.offi.fr/evenement/13128/images/120/1231432372564.jpg",
-   "url": "https://www.offi.fr/cinema/evenement/the-holiday-13128.html"
-  },
-  {
-   "cine": "Filmothèque",
-   "salle": "Salle Audrey",
-   "date": "2026-12-08",
-   "heure": "15:25",
-   "titre": "Taxi Driver",
-   "annee": "1976",
-   "duree": "1h55",
-   "cycle": "",
-   "note": "",
-   "image": "https://lafilmotheque.fr/v4/content/uploads/2015/01/affiche-Taxi-Driver-1976-1-346x480.jpg",
-   "url": "https://lafilmotheque.fr/films/taxi-driver/"
-  },
-  {
-   "cine": "Filmothèque",
-   "salle": "Salle Marilyn",
-   "date": "2026-12-08",
-   "heure": "15:35",
-   "titre": "Shanghai express",
-   "annee": "1932",
-   "duree": "1h22",
-   "cycle": "",
-   "note": "",
-   "image": "https://lafilmotheque.fr/v4/content/uploads/2026/09/Shanghai-express-affiche-321x480.jpeg",
-   "url": "https://lafilmotheque.fr/films/shanghai-express/"
-  },
-  {
-   "cine": "Le Champo",
-   "salle": "",
-   "date": "2026-12-08",
-   "heure": "15:40",
-   "titre": "Espoir",
-   "annee": "",
-   "duree": "1h28",
-   "cycle": "Drame",
-   "note": "VO",
-   "image": "https://files.offi.fr/evenement/9872/images/120/cb4e75083bd7498c8b823b907c9f39b5.jpg",
-   "url": "https://www.offi.fr/cinema/evenement/espoir-9872.html"
-  },
-  {
-   "cine": "Le Champo",
-   "salle": "",
-   "date": "2026-12-08",
-   "heure": "15:50",
-   "titre": "1984",
-   "annee": "",
-   "duree": "1h53",
-   "cycle": "Science-fiction",
-   "note": "VO (mercredi 20h : rencontre débat 1984 Joel Chapron , vendredi 19h30 : présentation par Vanessa Codaccioni, dimanche 16h30 : présentation 1984 Isabelle Jarry, mardi 20h : rencontre de L’Histoir",
-   "image": "https://files.offi.fr/evenement/108663/images/120/5dc90f193f030b50c247bc8f01ebed3d.jpg",
-   "url": "https://www.offi.fr/cinema/evenement/1984-version-restauree-108663.html"
-  },
-  {
-   "cine": "Épée de Bois",
-   "salle": "",
-   "date": "2026-12-08",
-   "heure": "15:50",
-   "titre": "Garance",
-   "annee": "",
-   "duree": "1h45",
-   "cycle": "Drame",
-   "note": "",
-   "image": "https://files.offi.fr/evenement/107782/images/120/ee89b54d4f42da57f325c0c24e12c91f.jpg",
-   "url": "https://www.offi.fr/cinema/evenement/garance-107782.html"
-  },
-  {
-   "cine": "Panthéon",
-   "salle": "",
-   "date": "2026-12-08",
-   "heure": "16:00",
-   "titre": "27 ans et demi",
-   "annee": "",
-   "duree": "1h28",
-   "cycle": "Drame",
-   "note": "",
-   "image": "https://files.offi.fr/evenement/108656/images/120/5fa8d12f88460da23d4a4442ae60184d.jpg",
-   "url": "https://www.offi.fr/cinema/evenement/27-ans-et-demi-108656.html"
-  },
-  {
-   "cine": "Filmothèque",
-   "salle": "Salle Marilyn",
-   "date": "2026-12-08",
-   "heure": "17:10",
-   "titre": "Punishment park",
-   "annee": "1970",
-   "duree": "1h28",
-   "cycle": "",
-   "note": "",
-   "image": "https://lafilmotheque.fr/v4/content/uploads/2026/02/Punishment-park-affiche-360x480.jpg",
-   "url": "https://lafilmotheque.fr/films/punishement-park/"
-  },
-  {
-   "cine": "Le Champo",
-   "salle": "",
-   "date": "2026-12-08",
-   "heure": "17:15",
-   "titre": "Raccrochez, c'est une erreur",
-   "annee": "",
-   "duree": "1h29",
-   "cycle": "Thriller",
-   "note": "VO",
-   "image": "https://files.offi.fr/evenement/22170/images/120/4f231037b72a495540786e5bdae5de2b.jpg",
-   "url": "https://www.offi.fr/cinema/evenement/raccrochez-cest-une-erreur-22170.html"
-  },
-  {
-   "cine": "Filmothèque",
-   "salle": "Salle Audrey",
-   "date": "2026-12-08",
-   "heure": "17:30",
-   "titre": "OHONG VILLAGE - 蚵豐村",
-   "annee": "2020",
-   "duree": "1h31",
-   "cycle": "",
-   "note": "",
-   "image": "https://lafilmotheque.fr/v4/content/uploads/2025/03/OHONg.jpeg",
-   "url": "https://lafilmotheque.fr/films/ohong-village-%e8%9a%b5%e8%b1%90%e6%9d%91/"
-  },
-  {
-   "cine": "Épée de Bois",
-   "salle": "",
-   "date": "2026-12-08",
-   "heure": "17:40",
-   "titre": "Moulin",
-   "annee": "",
-   "duree": "2h14",
-   "cycle": "mardi 17h40 : version française sous-titrée",
-   "note": "",
-   "image": "https://files.offi.fr/evenement/108208/images/120/7a92f2c96262ea57fef7ca1b7793e0e2.jpg",
-   "url": "https://www.offi.fr/cinema/evenement/moulin-108208.html"
-  },
-  {
-   "cine": "Panthéon",
-   "salle": "",
-   "date": "2026-12-08",
-   "heure": "17:45",
-   "titre": "27 ans et demi",
-   "annee": "",
-   "duree": "1h28",
-   "cycle": "Drame",
-   "note": "",
-   "image": "https://files.offi.fr/evenement/108656/images/120/5fa8d12f88460da23d4a4442ae60184d.jpg",
-   "url": "https://www.offi.fr/cinema/evenement/27-ans-et-demi-108656.html"
-  },
-  {
-   "cine": "Le Champo",
-   "salle": "",
-   "date": "2026-12-08",
-   "heure": "17:55",
-   "titre": "1984",
-   "annee": "",
-   "duree": "1h53",
-   "cycle": "Science-fiction",
-   "note": "VO (mercredi 20h : rencontre débat 1984 Joel Chapron , vendredi 19h30 : présentation par Vanessa Codaccioni, dimanche 16h30 : présentation 1984 Isabelle Jarry, mardi 20h : rencontre de L’Histoir",
-   "image": "https://files.offi.fr/evenement/108663/images/120/5dc90f193f030b50c247bc8f01ebed3d.jpg",
-   "url": "https://www.offi.fr/cinema/evenement/1984-version-restauree-108663.html"
-  },
-  {
-   "cine": "Épée de Bois",
-   "salle": "",
-   "date": "2026-12-08",
-   "heure": "18:10",
-   "titre": "Ce qui nous mène à toi",
-   "annee": "",
-   "duree": "1h36",
-   "cycle": "Drame",
-   "note": "",
-   "image": "https://files.offi.fr/evenement/108400/images/120/df907f601958592486f0172b40784566.jpg",
-   "url": "https://www.offi.fr/cinema/evenement/ce-qui-nous-mene-a-toi-108400.html"
-  },
-  {
-   "cine": "Le Champo",
-   "salle": "",
-   "date": "2026-12-08",
-   "heure": "19:00",
-   "titre": "Espoir",
-   "annee": "",
-   "duree": "1h28",
-   "cycle": "Drame",
-   "note": "VO",
-   "image": "https://files.offi.fr/evenement/9872/images/120/cb4e75083bd7498c8b823b907c9f39b5.jpg",
-   "url": "https://www.offi.fr/cinema/evenement/espoir-9872.html"
-  },
-  {
-   "cine": "Filmothèque",
-   "salle": "Salle Audrey",
-   "date": "2026-12-08",
-   "heure": "19:10",
-   "titre": "Barry Lyndon",
-   "annee": "1975",
-   "duree": "3h05",
-   "cycle": "",
-   "note": "",
-   "image": "https://lafilmotheque.fr/v4/content/uploads/2014/03/barry-lyndon-360x480.jpg",
-   "url": "https://lafilmotheque.fr/films/barry-lyndon/"
-  },
-  {
-   "cine": "Le Champo",
-   "salle": "",
-   "date": "2026-12-08",
-   "heure": "20:00",
-   "titre": "1984",
-   "annee": "",
-   "duree": "1h53",
-   "cycle": "Science-fiction",
-   "note": "VO (mercredi 20h : rencontre débat 1984 Joel Chapron , vendredi 19h30 : présentation par Vanessa Codaccioni, dimanche 16h30 : présentation 1984 Isabelle Jarry, mardi 20h : rencontre de L’Histoir",
-   "image": "https://files.offi.fr/evenement/108663/images/120/5dc90f193f030b50c247bc8f01ebed3d.jpg",
-   "url": "https://www.offi.fr/cinema/evenement/1984-version-restauree-108663.html"
-  },
-  {
-   "cine": "Panthéon",
-   "salle": "",
-   "date": "2026-12-08",
-   "heure": "20:00",
-   "titre": "Les Amants du Pont-Neuf",
-   "annee": "",
-   "duree": "2h05",
-   "cycle": "Lost in Frenchlation,séance en version originale sous-titrée en anglais et présentée par Manon Kerjanvier",
-   "note": "",
-   "image": "https://files.offi.fr/evenement/108569/images/120/936e28ef9bab4112a9b4e0a128c6d16e.jpg",
-   "url": "https://www.offi.fr/cinema/evenement/les-amants-du-pont-neuf-version-restauree-108569.html"
-  },
-  {
-   "cine": "Filmothèque",
-   "salle": "Salle Marilyn",
-   "date": "2026-12-08",
-   "heure": "20:10",
-   "titre": "House",
-   "annee": "1977",
-   "duree": "1h28",
-   "cycle": "",
-   "note": "",
-   "image": "https://lafilmotheque.fr/v4/content/uploads/2026/08/HOUSE-Affiche-FINAL-353x480.jpg",
-   "url": "https://lafilmotheque.fr/films/house/"
-  },
-  {
-   "cine": "Épée de Bois",
-   "salle": "",
-   "date": "2026-12-08",
-   "heure": "20:10",
-   "titre": "Piège de cristal",
-   "annee": "",
-   "duree": "2h05",
-   "cycle": "Thriller",
-   "note": "VO",
-   "image": "https://files.offi.fr/evenement/8390/images/120/40946dff8fcc1af4e848790426858dc3.jpg",
-   "url": "https://www.offi.fr/cinema/evenement/die-hard-1-piege-de-cristal-8390.html"
-  },
-  {
-   "cine": "Épée de Bois",
-   "salle": "",
-   "date": "2026-12-08",
-   "heure": "20:15",
-   "titre": "Les Braves (Coward)",
-   "annee": "",
-   "duree": "2h08",
-   "cycle": "Drame",
-   "note": "",
-   "image": "https://files.offi.fr/evenement/108494/images/120/3fc8392c8612dc9aecd1a0ab2bac1b1f.jpg",
-   "url": "https://www.offi.fr/cinema/evenement/les-braves-coward-108494.html"
-  },
-  {
-   "cine": "Le Champo",
-   "salle": "",
-   "date": "2026-12-08",
-   "heure": "20:35",
-   "titre": "Le Labyrinthe de Pan",
-   "annee": "",
-   "duree": "1h52",
-   "cycle": "Fantastique",
-   "note": "VO",
-   "image": "https://files.offi.fr/evenement/15377/images/120/dae9f8d67ec4b16b0e2bbd97e3cc089e.jpg",
-   "url": "https://www.offi.fr/cinema/evenement/le-labyrinthe-de-pan-15377.html"
-  },
-  {
-   "cine": "Filmothèque",
-   "salle": "Salle Marilyn",
-   "date": "2026-12-08",
-   "heure": "21:50",
-   "titre": "V POUR VENDETTA",
-   "annee": "2005",
-   "duree": "2h10",
-   "cycle": "",
-   "note": "",
-   "image": "https://lafilmotheque.fr/v4/content/uploads/2022/03/v-pour-vendetta-360x480.jpg",
-   "url": "https://lafilmotheque.fr/films/v-pour-vendetta/"
-  },
-  {
-   "cine": "Filmothèque",
-   "salle": "Salle Audrey",
-   "date": "2026-12-08",
-   "heure": "22:35",
-   "titre": "Suspiria",
-   "annee": "1977",
-   "duree": "1h35",
-   "cycle": "",
-   "note": "",
-   "image": "https://lafilmotheque.fr/v4/content/uploads/2025/09/18836278.webp",
-   "url": "https://lafilmotheque.fr/films/suspiria/"
-  },
   {
    "cine": "Panthéon",
    "salle": "",
@@ -484,6 +55,32 @@
    "note": "VO",
    "image": "https://files.offi.fr/evenement/13128/images/120/1231432372564.jpg",
    "url": "https://www.offi.fr/cinema/evenement/the-holiday-13128.html"
+  },
+  {
+   "cine": "Filmothèque",
+   "salle": "Salle Marilyn",
+   "date": "2026-12-09",
+   "heure": "13:30",
+   "titre": "LES YEUX SANS VISAGE",
+   "annee": "1960",
+   "duree": "1h28",
+   "cycle": "",
+   "note": "",
+   "image": "https://lafilmotheque.fr/v4/content/uploads/2018/01/Les_Yeux_sans_visage-360x480.jpg",
+   "url": "https://lafilmotheque.fr/films/les-yeux-sans-visage-2/"
+  },
+  {
+   "cine": "Filmothèque",
+   "salle": "Salle Audrey",
+   "date": "2026-12-09",
+   "heure": "13:30",
+   "titre": "Mort à Venise",
+   "annee": "1971",
+   "duree": "2h11",
+   "cycle": "",
+   "note": "",
+   "image": "https://lafilmotheque.fr/v4/content/uploads/2019/03/Mort-a-Venise-Affiche-conforme-fonce-scaled-366x480.jpg",
+   "url": "https://lafilmotheque.fr/films/mort-a-venise/"
   },
   {
    "cine": "Le Champo",
@@ -551,6 +148,32 @@
    "url": "https://www.offi.fr/cinema/evenement/notre-salut-107839.html"
   },
   {
+   "cine": "Filmothèque",
+   "salle": "Salle Marilyn",
+   "date": "2026-12-09",
+   "heure": "15:10",
+   "titre": "La Notte",
+   "annee": "1961",
+   "duree": "2h02",
+   "cycle": "",
+   "note": "",
+   "image": "https://lafilmotheque.fr/v4/content/uploads/2021/10/La-Notte-affiche-blanc-271x380-1.jpg",
+   "url": "https://lafilmotheque.fr/films/la-notte-2/"
+  },
+  {
+   "cine": "Filmothèque",
+   "salle": "Salle Audrey",
+   "date": "2026-12-09",
+   "heure": "15:50",
+   "titre": "The Yards",
+   "annee": "2000",
+   "duree": "1h55",
+   "cycle": "",
+   "note": "",
+   "image": "https://lafilmotheque.fr/v4/content/uploads/2016/04/049323_af-359x480.jpg",
+   "url": "https://lafilmotheque.fr/films/the-yards/"
+  },
+  {
    "cine": "Le Champo",
    "salle": "",
    "date": "2026-12-09",
@@ -603,6 +226,19 @@
    "url": "https://www.offi.fr/cinema/evenement/27-ans-et-demi-108656.html"
   },
   {
+   "cine": "Filmothèque",
+   "salle": "Salle Marilyn",
+   "date": "2026-12-09",
+   "heure": "17:30",
+   "titre": "Suspiria",
+   "annee": "1977",
+   "duree": "1h35",
+   "cycle": "",
+   "note": "",
+   "image": "https://lafilmotheque.fr/v4/content/uploads/2025/09/18836278.webp",
+   "url": "https://lafilmotheque.fr/films/suspiria/"
+  },
+  {
    "cine": "Épée de Bois",
    "salle": "",
    "date": "2026-12-09",
@@ -614,6 +250,19 @@
    "note": "VO",
    "image": "https://files.offi.fr/evenement/95148/images/120/a7f1bfd651eb30fb3b939f0a9ae29364.jpg",
    "url": "https://www.offi.fr/cinema/evenement/winter-break-95148.html"
+  },
+  {
+   "cine": "Filmothèque",
+   "salle": "Salle Audrey",
+   "date": "2026-12-09",
+   "heure": "18:00",
+   "titre": "Bande à part",
+   "annee": "1964",
+   "duree": "1h35",
+   "cycle": "",
+   "note": "",
+   "image": "https://lafilmotheque.fr/v4/content/uploads/2014/08/30236-352x480.jpg",
+   "url": "https://lafilmotheque.fr/films/bande-a-part/"
   },
   {
    "cine": "Le Champo",
@@ -668,6 +317,19 @@
    "url": "https://www.offi.fr/cinema/evenement/la-la-land-63454.html"
   },
   {
+   "cine": "Filmothèque",
+   "salle": "Salle Marilyn",
+   "date": "2026-12-09",
+   "heure": "19:30",
+   "titre": "Jacquot de Nantes",
+   "annee": "1990",
+   "duree": "1h48",
+   "cycle": "Jacquot de nantes d'agnès varda",
+   "note": "",
+   "image": "https://lafilmotheque.fr/v4/content/uploads/2026/11/Jacquot-de-Nantes-affiche-349x480.jpg",
+   "url": "https://lafilmotheque.fr/films/jacquot-de-nantes/"
+  },
+  {
    "cine": "Le Champo",
    "salle": "",
    "date": "2026-12-09",
@@ -679,6 +341,19 @@
    "note": "VO",
    "image": "https://files.offi.fr/evenement/108663/images/120/5dc90f193f030b50c247bc8f01ebed3d.jpg",
    "url": "https://www.offi.fr/cinema/evenement/1984-version-restauree-108663.html"
+  },
+  {
+   "cine": "Filmothèque",
+   "salle": "Salle Audrey",
+   "date": "2026-12-09",
+   "heure": "19:50",
+   "titre": "Les Anges déchus",
+   "annee": "1995",
+   "duree": "1h39",
+   "cycle": "",
+   "note": "",
+   "image": "https://lafilmotheque.fr/v4/content/uploads/2019/07/FALLEN-ANGELS-AFF-352x480.jpg",
+   "url": "https://lafilmotheque.fr/films/les-anges-dechus/"
   },
   {
    "cine": "Panthéon",
@@ -733,6 +408,19 @@
    "url": "https://www.offi.fr/cinema/evenement/la-la-land-63454.html"
   },
   {
+   "cine": "Filmothèque",
+   "salle": "Salle Audrey",
+   "date": "2026-12-09",
+   "heure": "21:40",
+   "titre": "The Tree of Life",
+   "annee": "2011",
+   "duree": "2h18",
+   "cycle": "",
+   "note": "",
+   "image": "https://lafilmotheque.fr/v4/content/uploads/2017/07/19704053-360x480.jpg",
+   "url": "https://lafilmotheque.fr/films/the-tree-of-life/"
+  },
+  {
    "cine": "Le Champo",
    "salle": "",
    "date": "2026-12-09",
@@ -744,6 +432,19 @@
    "note": "VO",
    "image": "https://files.offi.fr/evenement/108663/images/120/5dc90f193f030b50c247bc8f01ebed3d.jpg",
    "url": "https://www.offi.fr/cinema/evenement/1984-version-restauree-108663.html"
+  },
+  {
+   "cine": "Filmothèque",
+   "salle": "Salle Marilyn",
+   "date": "2026-12-09",
+   "heure": "22:20",
+   "titre": "Docteur Folamour",
+   "annee": "1964",
+   "duree": "1h35",
+   "cycle": "",
+   "note": "",
+   "image": "https://lafilmotheque.fr/v4/content/uploads/2014/05/docteur-folamour-1964-aff-01-g-354x480.jpg",
+   "url": "https://lafilmotheque.fr/films/docteur-folamour/"
   },
   {
    "cine": "Le Champo",
@@ -770,6 +471,32 @@
    "note": "VO",
    "image": "https://files.offi.fr/evenement/108663/images/120/5dc90f193f030b50c247bc8f01ebed3d.jpg",
    "url": "https://www.offi.fr/cinema/evenement/1984-version-restauree-108663.html"
+  },
+  {
+   "cine": "Filmothèque",
+   "salle": "Salle Marilyn",
+   "date": "2026-12-10",
+   "heure": "13:30",
+   "titre": "Le Charme discret de la bourgeoisie",
+   "annee": "1972",
+   "duree": "1h42",
+   "cycle": "",
+   "note": "",
+   "image": "https://lafilmotheque.fr/v4/content/uploads/2018/04/charme_1-31754-320x480.jpg",
+   "url": "https://lafilmotheque.fr/films/le-charme-discret-de-la-bourgeoisie/"
+  },
+  {
+   "cine": "Filmothèque",
+   "salle": "Salle Audrey",
+   "date": "2026-12-10",
+   "heure": "13:30",
+   "titre": "LA GRANDE ILLUSION",
+   "annee": "1937",
+   "duree": "1h55",
+   "cycle": "Jean renoir : Hommage au patron",
+   "note": "",
+   "image": "https://lafilmotheque.fr/v4/content/uploads/2017/03/La-grande-illusion-360x480.jpg",
+   "url": "https://lafilmotheque.fr/films/la-grande-illusion/"
   },
   {
    "cine": "Le Champo",
@@ -837,6 +564,32 @@
    "url": "https://www.offi.fr/cinema/evenement/27-ans-et-demi-108656.html"
   },
   {
+   "cine": "Filmothèque",
+   "salle": "Salle Marilyn",
+   "date": "2026-12-10",
+   "heure": "15:20",
+   "titre": "DEEP END",
+   "annee": "1970",
+   "duree": "1h30",
+   "cycle": "",
+   "note": "",
+   "image": "https://lafilmotheque.fr/v4/content/uploads/2017/12/deep-end1-360x480.jpg",
+   "url": "https://lafilmotheque.fr/films/deep-end/"
+  },
+  {
+   "cine": "Filmothèque",
+   "salle": "Salle Audrey",
+   "date": "2026-12-10",
+   "heure": "15:35",
+   "titre": "Les Banshees d'Inisherin",
+   "annee": "2022",
+   "duree": "1h54",
+   "cycle": "",
+   "note": "",
+   "image": "https://lafilmotheque.fr/v4/content/uploads/2026/11/les-banshees-dinisherin-affiche-353x480.webp",
+   "url": "https://lafilmotheque.fr/films/les-banshees-dinisherin/"
+  },
+  {
    "cine": "Le Champo",
    "salle": "",
    "date": "2026-12-10",
@@ -902,6 +655,32 @@
    "url": "https://www.offi.fr/cinema/evenement/tokyo-godfathers-77448.html"
   },
   {
+   "cine": "Filmothèque",
+   "salle": "Salle Marilyn",
+   "date": "2026-12-10",
+   "heure": "17:00",
+   "titre": "V POUR VENDETTA",
+   "annee": "2005",
+   "duree": "2h10",
+   "cycle": "",
+   "note": "",
+   "image": "https://lafilmotheque.fr/v4/content/uploads/2022/03/v-pour-vendetta-360x480.jpg",
+   "url": "https://lafilmotheque.fr/films/v-pour-vendetta/"
+  },
+  {
+   "cine": "Filmothèque",
+   "salle": "Salle Audrey",
+   "date": "2026-12-10",
+   "heure": "17:40",
+   "titre": "L'Evangile selon Saint Matthieu",
+   "annee": "1964",
+   "duree": "2h17",
+   "cycle": "",
+   "note": "",
+   "image": "https://lafilmotheque.fr/v4/content/uploads/2018/07/levangile-selon-saint-matthieu-1-360x480.jpg",
+   "url": "https://lafilmotheque.fr/films/levangile-selon-saint-matthieu-2/"
+  },
+  {
    "cine": "Le Champo",
    "salle": "",
    "date": "2026-12-10",
@@ -954,6 +733,19 @@
    "url": "https://www.offi.fr/cinema/evenement/le-feu-follet-10820.html"
   },
   {
+   "cine": "Filmothèque",
+   "salle": "Salle Marilyn",
+   "date": "2026-12-10",
+   "heure": "19:30",
+   "titre": "Beau travail",
+   "annee": "2000",
+   "duree": "1h32",
+   "cycle": "Beau travail de claire denis",
+   "note": "",
+   "image": "https://lafilmotheque.fr/v4/content/uploads/2026/09/Beau-travail-affiche-2-360x480.webp",
+   "url": "https://lafilmotheque.fr/films/beau-travail/"
+  },
+  {
    "cine": "Le Champo",
    "salle": "",
    "date": "2026-12-10",
@@ -965,6 +757,19 @@
    "note": "",
    "image": "https://files.offi.fr/evenement/9872/images/120/cb4e75083bd7498c8b823b907c9f39b5.jpg",
    "url": "https://www.offi.fr/cinema/evenement/espoir-9872.html"
+  },
+  {
+   "cine": "Filmothèque",
+   "salle": "Salle Audrey",
+   "date": "2026-12-10",
+   "heure": "20:10",
+   "titre": "Lost in translation",
+   "annee": "2004",
+   "duree": "1h44",
+   "cycle": "",
+   "note": "",
+   "image": "https://lafilmotheque.fr/v4/content/uploads/2019/10/lost-in-translation-affiche.jpg",
+   "url": "https://lafilmotheque.fr/films/lost-in-translation/"
   },
   {
    "cine": "Épée de Bois",
@@ -1004,6 +809,32 @@
    "note": "VO",
    "image": "https://files.offi.fr/evenement/108663/images/120/5dc90f193f030b50c247bc8f01ebed3d.jpg",
    "url": "https://www.offi.fr/cinema/evenement/1984-version-restauree-108663.html"
+  },
+  {
+   "cine": "Filmothèque",
+   "salle": "Salle Marilyn",
+   "date": "2026-12-10",
+   "heure": "22:10",
+   "titre": "Blow Up",
+   "annee": "1967",
+   "duree": "1h51",
+   "cycle": "",
+   "note": "",
+   "image": "https://lafilmotheque.fr/v4/content/uploads/2014/04/blow-up-pt.jpg",
+   "url": "https://lafilmotheque.fr/films/blow-up/"
+  },
+  {
+   "cine": "Filmothèque",
+   "salle": "Salle Audrey",
+   "date": "2026-12-10",
+   "heure": "22:10",
+   "titre": "Une Nuit en Enfer",
+   "annee": "1996",
+   "duree": "1h47",
+   "cycle": "",
+   "note": "",
+   "image": "https://lafilmotheque.fr/v4/content/uploads/2024/05/19076744-360x480.jpg",
+   "url": "https://lafilmotheque.fr/films/une-nuit-en-enfer/"
   },
   {
    "cine": "Le Champo",
@@ -1058,6 +889,32 @@
    "url": "https://www.offi.fr/cinema/evenement/1984-version-restauree-108663.html"
   },
   {
+   "cine": "Filmothèque",
+   "salle": "Salle Marilyn",
+   "date": "2026-12-11",
+   "heure": "13:30",
+   "titre": "LA BETE HUMAINE",
+   "annee": "1938",
+   "duree": "1h45",
+   "cycle": "Jean renoir : Hommage au patron",
+   "note": "",
+   "image": "https://lafilmotheque.fr/v4/content/uploads/2017/03/La-Bête-humaine-360x480.jpg",
+   "url": "https://lafilmotheque.fr/films/la-bete-humaine/"
+  },
+  {
+   "cine": "Filmothèque",
+   "salle": "Salle Audrey",
+   "date": "2026-12-11",
+   "heure": "13:30",
+   "titre": "Point limite",
+   "annee": "1964",
+   "duree": "1h52",
+   "cycle": "",
+   "note": "",
+   "image": "https://lafilmotheque.fr/v4/content/uploads/2025/02/point_limite-359x480.webp",
+   "url": "https://lafilmotheque.fr/films/point-limite/"
+  },
+  {
    "cine": "Le Champo",
    "salle": "",
    "date": "2026-12-11",
@@ -1097,6 +954,19 @@
    "url": "https://www.offi.fr/cinema/evenement/la-libertad-doble-108570.html"
   },
   {
+   "cine": "Filmothèque",
+   "salle": "Salle Marilyn",
+   "date": "2026-12-11",
+   "heure": "15:20",
+   "titre": "Goodbye, Dragon Inn",
+   "annee": "2004",
+   "duree": "1h22",
+   "cycle": "",
+   "note": "",
+   "image": "https://lafilmotheque.fr/v4/content/uploads/2025/04/18381473-360x480.webp",
+   "url": "https://lafilmotheque.fr/films/goodbye-dragon-inn/"
+  },
+  {
    "cine": "Le Champo",
    "salle": "",
    "date": "2026-12-11",
@@ -1108,6 +978,19 @@
    "note": "",
    "image": "https://files.offi.fr/evenement/9872/images/120/cb4e75083bd7498c8b823b907c9f39b5.jpg",
    "url": "https://www.offi.fr/cinema/evenement/espoir-9872.html"
+  },
+  {
+   "cine": "Filmothèque",
+   "salle": "Salle Audrey",
+   "date": "2026-12-11",
+   "heure": "15:30",
+   "titre": "La femme et le pantin (The Devil is a Woman)",
+   "annee": "1935",
+   "duree": "1h20",
+   "cycle": "Marlene dietrich : quand la femme prend le pouvoir",
+   "note": "",
+   "image": "https://lafilmotheque.fr/v4/content/uploads/2026/09/FEMME-PANTIN-affiche-321x480.jpg",
+   "url": "https://lafilmotheque.fr/films/la-femme-et-le-pantin-the-devil-is-a-woman/"
   },
   {
    "cine": "Épée de Bois",
@@ -1149,6 +1032,19 @@
    "url": "https://www.offi.fr/cinema/evenement/la-la-land-63454.html"
   },
   {
+   "cine": "Filmothèque",
+   "salle": "Salle Marilyn",
+   "date": "2026-12-11",
+   "heure": "17:00",
+   "titre": "Taxi Driver",
+   "annee": "1976",
+   "duree": "1h55",
+   "cycle": "TAXI DRIVER DE MARTIN SCORSESE EN RéEDITION 4K",
+   "note": "",
+   "image": "https://lafilmotheque.fr/v4/content/uploads/2015/01/affiche-Taxi-Driver-1976-1-346x480.jpg",
+   "url": "https://lafilmotheque.fr/films/taxi-driver/"
+  },
+  {
    "cine": "Le Champo",
    "salle": "",
    "date": "2026-12-11",
@@ -1173,6 +1069,19 @@
    "note": "",
    "image": "https://files.offi.fr/evenement/108656/images/120/5fa8d12f88460da23d4a4442ae60184d.jpg",
    "url": "https://www.offi.fr/cinema/evenement/27-ans-et-demi-108656.html"
+  },
+  {
+   "cine": "Filmothèque",
+   "salle": "Salle Audrey",
+   "date": "2026-12-11",
+   "heure": "17:10",
+   "titre": "Creepshow",
+   "annee": "1982",
+   "duree": "2h00",
+   "cycle": "",
+   "note": "",
+   "image": "https://lafilmotheque.fr/v4/content/uploads/2026/10/creepshow-320x480.webp",
+   "url": "https://lafilmotheque.fr/films/creepshow/"
   },
   {
    "cine": "Épée de Bois",
@@ -1212,6 +1121,32 @@
    "note": "",
    "image": "https://files.offi.fr/evenement/63454/images/120/a2550a812db0fbff7fa3ae9d55eedd7b.jpg",
    "url": "https://www.offi.fr/cinema/evenement/la-la-land-63454.html"
+  },
+  {
+   "cine": "Filmothèque",
+   "salle": "Salle Marilyn",
+   "date": "2026-12-11",
+   "heure": "19:15",
+   "titre": "SUEURS FROIDES",
+   "annee": "1958",
+   "duree": "2h06",
+   "cycle": "SUEURS FROIDES d'alfred hitchcock",
+   "note": "",
+   "image": "https://lafilmotheque.fr/v4/content/uploads/2023/08/sueurs_froides-scaled-322x480.jpg",
+   "url": "https://lafilmotheque.fr/films/sueurs-froides-2/"
+  },
+  {
+   "cine": "Filmothèque",
+   "salle": "Salle Audrey",
+   "date": "2026-12-11",
+   "heure": "19:30",
+   "titre": "EYES WIDE SHUT",
+   "annee": "1999",
+   "duree": "2h39",
+   "cycle": "",
+   "note": "",
+   "image": "https://lafilmotheque.fr/v4/content/uploads/2014/03/eyes-wide-shut-321x480.jpg",
+   "url": "https://lafilmotheque.fr/films/eyes-wide-shut/"
   },
   {
    "cine": "Le Champo",
@@ -1292,6 +1227,32 @@
    "url": "https://www.offi.fr/cinema/evenement/1984-version-restauree-108663.html"
   },
   {
+   "cine": "Filmothèque",
+   "salle": "Salle Marilyn",
+   "date": "2026-12-11",
+   "heure": "22:20",
+   "titre": "TRAINSPOTTING",
+   "annee": "1996",
+   "duree": "1h34",
+   "cycle": "",
+   "note": "",
+   "image": "https://lafilmotheque.fr/v4/content/uploads/2017/02/Trainspotting-360x480.jpg",
+   "url": "https://lafilmotheque.fr/films/trainspotting/"
+  },
+  {
+   "cine": "Filmothèque",
+   "salle": "Salle Audrey",
+   "date": "2026-12-11",
+   "heure": "22:20",
+   "titre": "Drive",
+   "annee": "2011",
+   "duree": "1h40",
+   "cycle": "",
+   "note": "",
+   "image": "https://lafilmotheque.fr/v4/content/uploads/2022/10/19803697.jpg-c_310_420_x-f_jpg-q_x-xxyxx.jpg",
+   "url": "https://lafilmotheque.fr/films/drive/"
+  },
+  {
    "cine": "Le Champo",
    "salle": "",
    "date": "2026-12-12",
@@ -1344,6 +1305,32 @@
    "url": "https://www.offi.fr/cinema/evenement/si-tu-tends-loreille-81125.html"
   },
   {
+   "cine": "Filmothèque",
+   "salle": "Salle Marilyn",
+   "date": "2026-12-12",
+   "heure": "13:30",
+   "titre": "LA REGLE DU JEU",
+   "annee": "1939",
+   "duree": "1h45",
+   "cycle": "Jean renoir : Hommage au patron",
+   "note": "",
+   "image": "https://lafilmotheque.fr/v4/content/uploads/2017/03/La-règle-du-jeu-480x346.jpg",
+   "url": "https://lafilmotheque.fr/films/la-regle-du-jeu/"
+  },
+  {
+   "cine": "Filmothèque",
+   "salle": "Salle Audrey",
+   "date": "2026-12-12",
+   "heure": "13:30",
+   "titre": "Assurance sur la mort",
+   "annee": "1944",
+   "duree": "1h47",
+   "cycle": "",
+   "note": "",
+   "image": "https://lafilmotheque.fr/v4/content/uploads/2016/05/Assurance-sur-la-mort-affiche.webp",
+   "url": "https://lafilmotheque.fr/films/assurance-sur-la-mort/"
+  },
+  {
    "cine": "Panthéon",
    "salle": "",
    "date": "2026-12-12",
@@ -1383,6 +1370,19 @@
    "url": "https://www.offi.fr/cinema/evenement/1984-version-restauree-108663.html"
   },
   {
+   "cine": "Filmothèque",
+   "salle": "Salle Audrey",
+   "date": "2026-12-12",
+   "heure": "15:30",
+   "titre": "L'IMPÉRATRICE ROUGE",
+   "annee": "1934",
+   "duree": "1h45",
+   "cycle": "Marlene dietrich : quand la femme prend le pouvoir",
+   "note": "",
+   "image": "https://lafilmotheque.fr/v4/content/uploads/2025/03/IMPERATRICE-ROUGE-affiche-321x480.jpg",
+   "url": "https://lafilmotheque.fr/films/limperatrice-rouge/"
+  },
+  {
    "cine": "Panthéon",
    "salle": "",
    "date": "2026-12-12",
@@ -1394,6 +1394,19 @@
    "note": "VO",
    "image": "https://files.offi.fr/evenement/107399/images/120/a7e7b61e5bd13db23e215ccbc04ae013.jpg",
    "url": "https://www.offi.fr/cinema/evenement/fjord-107399.html"
+  },
+  {
+   "cine": "Filmothèque",
+   "salle": "Salle Marilyn",
+   "date": "2026-12-12",
+   "heure": "15:40",
+   "titre": "Vivre sa vie",
+   "annee": "1962",
+   "duree": "1h24",
+   "cycle": "",
+   "note": "",
+   "image": "https://lafilmotheque.fr/v4/content/uploads/2014/07/affiche-Vivre-sa-vie-1962-2-360x480.jpg",
+   "url": "https://lafilmotheque.fr/films/vivre-sa-vie/"
   },
   {
    "cine": "Épée de Bois",
@@ -1433,6 +1446,45 @@
    "note": "VO",
    "image": "https://files.offi.fr/evenement/11856/images/120/4eb90e29a8e807a1acf929832b97a738.jpg",
    "url": "https://www.offi.fr/cinema/evenement/la-garconniere-11856.html"
+  },
+  {
+   "cine": "Filmothèque",
+   "salle": "Salle Marilyn",
+   "date": "2026-12-12",
+   "heure": "17:30",
+   "titre": "I'm still kind of a Daydreamer",
+   "annee": "2025",
+   "duree": "1h30",
+   "cycle": "I'm still kind of a a daydreamer de Eva Y.C. Chen",
+   "note": "",
+   "image": "https://lafilmotheque.fr/v4/content/uploads/2026/03/Im-still-kind-of-a-day-dreamer-affiche-320x480.webp",
+   "url": "https://lafilmotheque.fr/films/im-still-kind-of-a-day-dreamer/"
+  },
+  {
+   "cine": "Filmothèque",
+   "salle": "Salle Marilyn",
+   "date": "2026-12-12",
+   "heure": "17:30",
+   "titre": "I'm still kind of a Daydreamer",
+   "annee": "2025",
+   "duree": "1h30",
+   "cycle": "I'm still kind of a a daydreamer de Eva Y.C. Chen",
+   "note": "",
+   "image": "https://lafilmotheque.fr/v4/content/uploads/2026/03/Im-still-kind-of-a-day-dreamer-affiche-320x480.webp",
+   "url": "https://lafilmotheque.fr/films/im-still-kind-of-a-day-dreamer/"
+  },
+  {
+   "cine": "Filmothèque",
+   "salle": "Salle Audrey",
+   "date": "2026-12-12",
+   "heure": "17:40",
+   "titre": "THE THING",
+   "annee": "1982",
+   "duree": "1h49",
+   "cycle": "",
+   "note": "",
+   "image": "https://lafilmotheque.fr/v4/content/uploads/2021/06/The-Thing-aff-360x480.jpg",
+   "url": "https://lafilmotheque.fr/films/the-thing/"
   },
   {
    "cine": "Panthéon",
@@ -1500,6 +1552,32 @@
    "url": "https://www.offi.fr/cinema/evenement/1984-version-restauree-108663.html"
   },
   {
+   "cine": "Filmothèque",
+   "salle": "Salle Audrey",
+   "date": "2026-12-12",
+   "heure": "19:45",
+   "titre": "Taxi Driver",
+   "annee": "1976",
+   "duree": "1h55",
+   "cycle": "TAXI DRIVER DE MARTIN SCORSESE EN RéEDITION 4K",
+   "note": "",
+   "image": "https://lafilmotheque.fr/v4/content/uploads/2015/01/affiche-Taxi-Driver-1976-1-346x480.jpg",
+   "url": "https://lafilmotheque.fr/films/taxi-driver/"
+  },
+  {
+   "cine": "Filmothèque",
+   "salle": "Salle Marilyn",
+   "date": "2026-12-12",
+   "heure": "20:00",
+   "titre": "THELMA ET LOUISE",
+   "annee": "1991",
+   "duree": "2h09",
+   "cycle": "",
+   "note": "",
+   "image": "https://lafilmotheque.fr/v4/content/uploads/2019/05/5492139-360x480.webp",
+   "url": "https://lafilmotheque.fr/films/thelma-et-louise/"
+  },
+  {
    "cine": "Panthéon",
    "salle": "",
    "date": "2026-12-12",
@@ -1563,6 +1641,32 @@
    "note": "VO",
    "image": "https://files.offi.fr/evenement/108663/images/120/5dc90f193f030b50c247bc8f01ebed3d.jpg",
    "url": "https://www.offi.fr/cinema/evenement/1984-version-restauree-108663.html"
+  },
+  {
+   "cine": "Filmothèque",
+   "salle": "Salle Audrey",
+   "date": "2026-12-12",
+   "heure": "22:00",
+   "titre": "Eternal Sunshine of the Spotless Mind",
+   "annee": "2004",
+   "duree": "1h48",
+   "cycle": "",
+   "note": "",
+   "image": "https://lafilmotheque.fr/v4/content/uploads/2019/01/eternal-sunshine-of-the-spotless-mind-affiche.jpg",
+   "url": "https://lafilmotheque.fr/films/eternal-sunshine-of-the-spotless-mind/"
+  },
+  {
+   "cine": "Filmothèque",
+   "salle": "Salle Marilyn",
+   "date": "2026-12-12",
+   "heure": "22:20",
+   "titre": "After Hours",
+   "annee": "1985",
+   "duree": "1h38",
+   "cycle": "",
+   "note": "",
+   "image": "https://lafilmotheque.fr/v4/content/uploads/2015/01/after-hours-affiche.jpg",
+   "url": "https://lafilmotheque.fr/films/after-hours/"
   },
   {
    "cine": "Épée de Bois",
@@ -1643,6 +1747,32 @@
    "url": "https://www.offi.fr/cinema/evenement/laffaire-marie-claire-108326.html"
   },
   {
+   "cine": "Filmothèque",
+   "salle": "Salle Marilyn",
+   "date": "2026-12-13",
+   "heure": "13:30",
+   "titre": "Cléo de 5 à 7",
+   "annee": "1962",
+   "duree": "1h30",
+   "cycle": "",
+   "note": "",
+   "image": "https://lafilmotheque.fr/v4/content/uploads/2023/07/cleo_de_5_a_7-937846899-large-341x480.jpg",
+   "url": "https://lafilmotheque.fr/films/cleo-de-5-a-7/"
+  },
+  {
+   "cine": "Filmothèque",
+   "salle": "Salle Audrey",
+   "date": "2026-12-13",
+   "heure": "13:30",
+   "titre": "TAXI TEHERAN",
+   "annee": "2015",
+   "duree": "1h22",
+   "cycle": "",
+   "note": "",
+   "image": "https://lafilmotheque.fr/v4/content/uploads/2022/11/546075-353x480.jpg",
+   "url": "https://lafilmotheque.fr/films/23139-2/"
+  },
+  {
    "cine": "Panthéon",
    "salle": "",
    "date": "2026-12-13",
@@ -1695,6 +1825,19 @@
    "url": "https://www.offi.fr/cinema/evenement/les-braves-coward-108494.html"
   },
   {
+   "cine": "Filmothèque",
+   "salle": "Salle Audrey",
+   "date": "2026-12-13",
+   "heure": "15:00",
+   "titre": "Shanghai express",
+   "annee": "1932",
+   "duree": "1h22",
+   "cycle": "Marlene dietrich : quand la femme prend le pouvoir",
+   "note": "",
+   "image": "https://lafilmotheque.fr/v4/content/uploads/2026/09/Shanghai-express-affiche-321x480.jpeg",
+   "url": "https://lafilmotheque.fr/films/shanghai-express/"
+  },
+  {
    "cine": "Épée de Bois",
    "salle": "",
    "date": "2026-12-13",
@@ -1706,6 +1849,19 @@
    "note": "",
    "image": "https://files.offi.fr/evenement/20305/images/120/d18bf279206df6cbdfd6be52713ab8c0.jpg",
    "url": "https://www.offi.fr/cinema/evenement/peau-dane-20305.html"
+  },
+  {
+   "cine": "Filmothèque",
+   "salle": "Salle Marilyn",
+   "date": "2026-12-13",
+   "heure": "15:10",
+   "titre": "MA NUIT CHEZ MAUD",
+   "annee": "1969",
+   "duree": "1h50",
+   "cycle": "",
+   "note": "",
+   "image": "https://lafilmotheque.fr/v4/content/uploads/2014/07/affiche1-355x480.jpg",
+   "url": "https://lafilmotheque.fr/films/ma-nuit-chez-maud/"
   },
   {
    "cine": "Panthéon",
@@ -1747,6 +1903,19 @@
    "url": "https://www.offi.fr/cinema/evenement/1984-version-restauree-108663.html"
   },
   {
+   "cine": "Filmothèque",
+   "salle": "Salle Audrey",
+   "date": "2026-12-13",
+   "heure": "16:35",
+   "titre": "Le Fabuleux Destin d'Amélie Poulain",
+   "annee": "2001",
+   "duree": "2h00",
+   "cycle": "",
+   "note": "",
+   "image": "https://lafilmotheque.fr/v4/content/uploads/2024/02/qfpb9U48YkILO6kHJhL4kQ5dgVC-scaled-320x480.jpg",
+   "url": "https://lafilmotheque.fr/films/le-fabuleux-destin-damelie-poulain/"
+  },
+  {
    "cine": "Épée de Bois",
    "salle": "",
    "date": "2026-12-13",
@@ -1758,6 +1927,19 @@
    "note": "",
    "image": "https://files.offi.fr/evenement/108208/images/120/7a92f2c96262ea57fef7ca1b7793e0e2.jpg",
    "url": "https://www.offi.fr/cinema/evenement/moulin-108208.html"
+  },
+  {
+   "cine": "Filmothèque",
+   "salle": "Salle Marilyn",
+   "date": "2026-12-13",
+   "heure": "17:20",
+   "titre": "Incendies",
+   "annee": "2010",
+   "duree": "2h03",
+   "cycle": "",
+   "note": "",
+   "image": "https://lafilmotheque.fr/v4/content/uploads/2024/04/da2a0a82b974d4ae9e15fe758e2a1af7-333x480.jpg",
+   "url": "https://lafilmotheque.fr/films/incendies/"
   },
   {
    "cine": "Épée de Bois",
@@ -1786,6 +1968,19 @@
    "url": "https://www.offi.fr/cinema/evenement/27-ans-et-demi-108656.html"
   },
   {
+   "cine": "Filmothèque",
+   "salle": "Salle Audrey",
+   "date": "2026-12-13",
+   "heure": "18:50",
+   "titre": "Taxi Driver",
+   "annee": "1976",
+   "duree": "1h55",
+   "cycle": "TAXI DRIVER DE MARTIN SCORSESE EN RéEDITION 4K",
+   "note": "",
+   "image": "https://lafilmotheque.fr/v4/content/uploads/2015/01/affiche-Taxi-Driver-1976-1-346x480.jpg",
+   "url": "https://lafilmotheque.fr/films/taxi-driver/"
+  },
+  {
    "cine": "Le Champo",
    "salle": "",
    "date": "2026-12-13",
@@ -1810,6 +2005,19 @@
    "note": "",
    "image": "https://files.offi.fr/evenement/9872/images/120/cb4e75083bd7498c8b823b907c9f39b5.jpg",
    "url": "https://www.offi.fr/cinema/evenement/espoir-9872.html"
+  },
+  {
+   "cine": "Filmothèque",
+   "salle": "Salle Marilyn",
+   "date": "2026-12-13",
+   "heure": "19:40",
+   "titre": "Matrix",
+   "annee": "1999",
+   "duree": "2h16",
+   "cycle": "",
+   "note": "",
+   "image": "https://lafilmotheque.fr/v4/content/uploads/2021/12/Matrix-352x480.jpg",
+   "url": "https://lafilmotheque.fr/films/matrix/"
   },
   {
    "cine": "Épée de Bois",
@@ -1864,6 +2072,19 @@
    "url": "https://www.offi.fr/cinema/evenement/tokyo-godfathers-77448.html"
   },
   {
+   "cine": "Filmothèque",
+   "salle": "Salle Audrey",
+   "date": "2026-12-13",
+   "heure": "21:00",
+   "titre": "La Dolce Vita",
+   "annee": "1959",
+   "duree": "2h58",
+   "cycle": "",
+   "note": "",
+   "image": "https://lafilmotheque.fr/v4/content/uploads/2014/07/Recto-DV-2014-340x480.jpg",
+   "url": "https://lafilmotheque.fr/films/la-dolce-vita/"
+  },
+  {
    "cine": "Le Champo",
    "salle": "",
    "date": "2026-12-13",
@@ -1875,6 +2096,19 @@
    "note": "",
    "image": "https://files.offi.fr/evenement/9872/images/120/cb4e75083bd7498c8b823b907c9f39b5.jpg",
    "url": "https://www.offi.fr/cinema/evenement/espoir-9872.html"
+  },
+  {
+   "cine": "Filmothèque",
+   "salle": "Salle Marilyn",
+   "date": "2026-12-13",
+   "heure": "22:05",
+   "titre": "Memento",
+   "annee": "2000",
+   "duree": "1h56",
+   "cycle": "",
+   "note": "",
+   "image": "https://lafilmotheque.fr/v4/content/uploads/2020/08/memento-325x480.jpg",
+   "url": "https://lafilmotheque.fr/films/memento/"
   },
   {
    "cine": "Le Champo",
@@ -1901,6 +2135,32 @@
    "note": "",
    "image": "https://files.offi.fr/evenement/9872/images/120/cb4e75083bd7498c8b823b907c9f39b5.jpg",
    "url": "https://www.offi.fr/cinema/evenement/espoir-9872.html"
+  },
+  {
+   "cine": "Filmothèque",
+   "salle": "Salle Marilyn",
+   "date": "2026-12-14",
+   "heure": "13:30",
+   "titre": "A l'Est d'Eden",
+   "annee": "1954",
+   "duree": "1h55",
+   "cycle": "",
+   "note": "",
+   "image": "https://lafilmotheque.fr/v4/content/uploads/2017/12/eden-kazan-361x480.jpg",
+   "url": "https://lafilmotheque.fr/films/a-lest-deden/"
+  },
+  {
+   "cine": "Filmothèque",
+   "salle": "Salle Audrey",
+   "date": "2026-12-14",
+   "heure": "13:30",
+   "titre": "LE FLEUVE",
+   "annee": "1951",
+   "duree": "1h39",
+   "cycle": "Jean renoir : Hommage au patron",
+   "note": "",
+   "image": "https://lafilmotheque.fr/v4/content/uploads/2017/03/Le-Fleuve-360x480.jpg",
+   "url": "https://lafilmotheque.fr/films/le-fleuve/"
   },
   {
    "cine": "Panthéon",
@@ -1981,6 +2241,32 @@
    "url": "https://www.offi.fr/cinema/evenement/la-libertad-doble-108570.html"
   },
   {
+   "cine": "Filmothèque",
+   "salle": "Salle Audrey",
+   "date": "2026-12-14",
+   "heure": "15:20",
+   "titre": "L'ange bleu",
+   "annee": "1930",
+   "duree": "1h44",
+   "cycle": "Marlene dietrich : quand la femme prend le pouvoir",
+   "note": "",
+   "image": "https://lafilmotheque.fr/v4/content/uploads/2026/11/Lange-bleu-affiche-356x480.jpg",
+   "url": "https://lafilmotheque.fr/films/lange-bleu/"
+  },
+  {
+   "cine": "Filmothèque",
+   "salle": "Salle Marilyn",
+   "date": "2026-12-14",
+   "heure": "15:35",
+   "titre": "Douze Hommes en Colère",
+   "annee": "1957",
+   "duree": "1h35",
+   "cycle": "",
+   "note": "",
+   "image": "https://lafilmotheque.fr/v4/content/uploads/2024/01/6ry3ihhtctwr4dgxai8lopls6bs-869-320x480.jpg",
+   "url": "https://lafilmotheque.fr/films/douze-hommes-en-colere/"
+  },
+  {
    "cine": "Le Champo",
    "salle": "",
    "date": "2026-12-14",
@@ -2031,6 +2317,32 @@
    "note": "",
    "image": "https://files.offi.fr/evenement/108656/images/120/5fa8d12f88460da23d4a4442ae60184d.jpg",
    "url": "https://www.offi.fr/cinema/evenement/27-ans-et-demi-108656.html"
+  },
+  {
+   "cine": "Filmothèque",
+   "salle": "Salle Marilyn",
+   "date": "2026-12-14",
+   "heure": "17:20",
+   "titre": "Punishment park",
+   "annee": "1970",
+   "duree": "1h28",
+   "cycle": "",
+   "note": "",
+   "image": "https://lafilmotheque.fr/v4/content/uploads/2026/02/Punishment-park-affiche-360x480.jpg",
+   "url": "https://lafilmotheque.fr/films/punishement-park/"
+  },
+  {
+   "cine": "Filmothèque",
+   "salle": "Salle Audrey",
+   "date": "2026-12-14",
+   "heure": "17:20",
+   "titre": "Conversation secrète",
+   "annee": "1974",
+   "duree": "1h53",
+   "cycle": "",
+   "note": "",
+   "image": "https://lafilmotheque.fr/v4/content/uploads/2025/10/unnamed-1-360x480.jpg",
+   "url": "https://lafilmotheque.fr/films/conversation-secrete/"
   },
   {
    "cine": "Épée de Bois",
@@ -2085,6 +2397,32 @@
    "url": "https://www.offi.fr/cinema/evenement/la-la-land-63454.html"
   },
   {
+   "cine": "Filmothèque",
+   "salle": "Salle Marilyn",
+   "date": "2026-12-14",
+   "heure": "19:15",
+   "titre": "MONSIEUR KLEIN",
+   "annee": "1976",
+   "duree": "2h03",
+   "cycle": "ciné-club cejart : monsieur klein de joseph losey",
+   "note": "",
+   "image": "https://lafilmotheque.fr/v4/content/uploads/2019/04/Monsieur-Klein-affiche-340x480.jpg",
+   "url": "https://lafilmotheque.fr/films/monsieur-klein/"
+  },
+  {
+   "cine": "Filmothèque",
+   "salle": "Salle Audrey",
+   "date": "2026-12-14",
+   "heure": "19:30",
+   "titre": "Taxi Driver",
+   "annee": "1976",
+   "duree": "1h55",
+   "cycle": "TAXI DRIVER DE MARTIN SCORSESE EN RéEDITION 4K",
+   "note": "",
+   "image": "https://lafilmotheque.fr/v4/content/uploads/2015/01/affiche-Taxi-Driver-1976-1-346x480.jpg",
+   "url": "https://lafilmotheque.fr/films/taxi-driver/"
+  },
+  {
    "cine": "Panthéon",
    "salle": "",
    "date": "2026-12-14",
@@ -2137,6 +2475,19 @@
    "url": "https://www.offi.fr/cinema/evenement/paris-texas-20004.html"
   },
   {
+   "cine": "Filmothèque",
+   "salle": "Salle Audrey",
+   "date": "2026-12-14",
+   "heure": "21:35",
+   "titre": "2001, l'odyssée de l'espace",
+   "annee": "1968",
+   "duree": "2h29",
+   "cycle": "",
+   "note": "",
+   "image": "https://lafilmotheque.fr/v4/content/uploads/2018/05/4306860.jpg-r_1920_1080-f_jpg-q_x-xxyxx-325x480.jpg",
+   "url": "https://lafilmotheque.fr/films/2001-lodyssee-de-lespace/"
+  },
+  {
    "cine": "Le Champo",
    "salle": "",
    "date": "2026-12-14",
@@ -2148,6 +2499,19 @@
    "note": "VO",
    "image": "https://files.offi.fr/evenement/108663/images/120/5dc90f193f030b50c247bc8f01ebed3d.jpg",
    "url": "https://www.offi.fr/cinema/evenement/1984-version-restauree-108663.html"
+  },
+  {
+   "cine": "Filmothèque",
+   "salle": "Salle Marilyn",
+   "date": "2026-12-14",
+   "heure": "22:20",
+   "titre": "LA CHINOISE",
+   "annee": "1967",
+   "duree": "1h39",
+   "cycle": "",
+   "note": "",
+   "image": "https://lafilmotheque.fr/v4/content/uploads/2022/09/la-chinoise-357x480.jpg",
+   "url": "https://lafilmotheque.fr/films/la-chinoise/"
   },
   {
    "cine": "Le Champo",
@@ -2174,6 +2538,32 @@
    "note": "",
    "image": "https://files.offi.fr/evenement/63454/images/120/a2550a812db0fbff7fa3ae9d55eedd7b.jpg",
    "url": "https://www.offi.fr/cinema/evenement/la-la-land-63454.html"
+  },
+  {
+   "cine": "Filmothèque",
+   "salle": "Salle Marilyn",
+   "date": "2026-12-15",
+   "heure": "13:30",
+   "titre": "LE CARROSSE D'OR",
+   "annee": "1952",
+   "duree": "1h40",
+   "cycle": "Jean renoir : Hommage au patron",
+   "note": "",
+   "image": "https://lafilmotheque.fr/v4/content/uploads/2017/03/artoff6110-359x480.jpg",
+   "url": "https://lafilmotheque.fr/films/le-carrosse-dor/"
+  },
+  {
+   "cine": "Filmothèque",
+   "salle": "Salle Audrey",
+   "date": "2026-12-15",
+   "heure": "13:30",
+   "titre": "Sunset boulevard",
+   "annee": "1950",
+   "duree": "1h50",
+   "cycle": "",
+   "note": "",
+   "image": "https://lafilmotheque.fr/v4/content/uploads/2013/10/sunset_boulevard_xlg-318x480.jpg",
+   "url": "https://lafilmotheque.fr/films/sunset-boulevard/"
   },
   {
    "cine": "Panthéon",
@@ -2241,6 +2631,19 @@
    "url": "https://www.offi.fr/cinema/evenement/notre-salut-107839.html"
   },
   {
+   "cine": "Filmothèque",
+   "salle": "Salle Marilyn",
+   "date": "2026-12-15",
+   "heure": "15:20",
+   "titre": "QUAND LA VILLE DORT",
+   "annee": "1950",
+   "duree": "1h52",
+   "cycle": "",
+   "note": "",
+   "image": "https://lafilmotheque.fr/v4/content/uploads/2023/08/quand_la_ville_dort-334x480.jpg",
+   "url": "https://lafilmotheque.fr/films/quand-la-ville-dort/"
+  },
+  {
    "cine": "Le Champo",
    "salle": "",
    "date": "2026-12-15",
@@ -2267,6 +2670,19 @@
    "url": "https://www.offi.fr/cinema/evenement/les-survivants-du-che-107659.html"
   },
   {
+   "cine": "Filmothèque",
+   "salle": "Salle Audrey",
+   "date": "2026-12-15",
+   "heure": "15:35",
+   "titre": "Shanghai express",
+   "annee": "1932",
+   "duree": "1h22",
+   "cycle": "Marlene dietrich : quand la femme prend le pouvoir",
+   "note": "",
+   "image": "https://lafilmotheque.fr/v4/content/uploads/2026/09/Shanghai-express-affiche-321x480.jpeg",
+   "url": "https://lafilmotheque.fr/films/shanghai-express/"
+  },
+  {
    "cine": "Le Champo",
    "salle": "",
    "date": "2026-12-15",
@@ -2280,6 +2696,19 @@
    "url": "https://www.offi.fr/cinema/evenement/le-labyrinthe-de-pan-15377.html"
   },
   {
+   "cine": "Filmothèque",
+   "salle": "Salle Audrey",
+   "date": "2026-12-15",
+   "heure": "17:10",
+   "titre": "LA BATAILLE D'ALGER",
+   "annee": "1966",
+   "duree": "2h01",
+   "cycle": "",
+   "note": "",
+   "image": "https://lafilmotheque.fr/v4/content/uploads/2016/11/la-bataille-dalger-Affiche-360x480.jpg",
+   "url": "https://lafilmotheque.fr/films/la-bataille-dalger/"
+  },
+  {
    "cine": "Épée de Bois",
    "salle": "",
    "date": "2026-12-15",
@@ -2291,6 +2720,19 @@
    "note": "",
    "image": "https://files.offi.fr/evenement/108208/images/120/7a92f2c96262ea57fef7ca1b7793e0e2.jpg",
    "url": "https://www.offi.fr/cinema/evenement/moulin-108208.html"
+  },
+  {
+   "cine": "Filmothèque",
+   "salle": "Salle Marilyn",
+   "date": "2026-12-15",
+   "heure": "17:20",
+   "titre": "Taxi Driver",
+   "annee": "1976",
+   "duree": "1h55",
+   "cycle": "TAXI DRIVER DE MARTIN SCORSESE EN RéEDITION 4K",
+   "note": "",
+   "image": "https://lafilmotheque.fr/v4/content/uploads/2015/01/affiche-Taxi-Driver-1976-1-346x480.jpg",
+   "url": "https://lafilmotheque.fr/films/taxi-driver/"
   },
   {
    "cine": "Le Champo",
@@ -2343,6 +2785,32 @@
    "note": "",
    "image": "https://files.offi.fr/evenement/63454/images/120/a2550a812db0fbff7fa3ae9d55eedd7b.jpg",
    "url": "https://www.offi.fr/cinema/evenement/la-la-land-63454.html"
+  },
+  {
+   "cine": "Filmothèque",
+   "salle": "Salle Audrey",
+   "date": "2026-12-15",
+   "heure": "19:30",
+   "titre": "In The Mood For Love",
+   "annee": "2000",
+   "duree": "1h38",
+   "cycle": "",
+   "note": "",
+   "image": "https://lafilmotheque.fr/v4/content/uploads/2020/10/In-The-Mood-For-Love-Wong-Kar-Wai-354x480.jpg",
+   "url": "https://lafilmotheque.fr/films/in-the-mood-for-love/"
+  },
+  {
+   "cine": "Filmothèque",
+   "salle": "Salle Marilyn",
+   "date": "2026-12-15",
+   "heure": "19:30",
+   "titre": "La prière aux étoiles",
+   "annee": "1941",
+   "duree": "1h20",
+   "cycle": "La prière aux étoiles de marcel pagnol",
+   "note": "",
+   "image": "https://lafilmotheque.fr/v4/content/uploads/2026/09/La-priere-aux-etoiles-367x480.jpeg",
+   "url": "https://lafilmotheque.fr/films/la-priere-aux-etoiles/"
   },
   {
    "cine": "Le Champo",
@@ -2408,6 +2876,32 @@
    "note": "VO",
    "image": "https://files.offi.fr/evenement/108663/images/120/5dc90f193f030b50c247bc8f01ebed3d.jpg",
    "url": "https://www.offi.fr/cinema/evenement/1984-version-restauree-108663.html"
+  },
+  {
+   "cine": "Filmothèque",
+   "salle": "Salle Audrey",
+   "date": "2026-12-15",
+   "heure": "21:30",
+   "titre": "Mulholland Drive",
+   "annee": "2001",
+   "duree": "2h26",
+   "cycle": "",
+   "note": "",
+   "image": "https://lafilmotheque.fr/v4/content/uploads/2014/03/mulholland-drive-360x480.jpg",
+   "url": "https://lafilmotheque.fr/films/mulholland-drive/"
+  },
+  {
+   "cine": "Filmothèque",
+   "salle": "Salle Marilyn",
+   "date": "2026-12-15",
+   "heure": "22:10",
+   "titre": "WHIPLASH",
+   "annee": "2014",
+   "duree": "1h47",
+   "cycle": "",
+   "note": "",
+   "image": "https://lafilmotheque.fr/v4/content/uploads/2023/01/whiplash_affiche-360x480.jpg",
+   "url": "https://lafilmotheque.fr/films/whiplash/"
   }
  ]
 }
