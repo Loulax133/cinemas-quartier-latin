@@ -1,399 +1,9 @@
 {
- "maj": "2026-12-22T12:51",
+ "maj": "2026-12-23T12:31",
  "problemes": [
   "La Clef : aucune séance récupérée"
  ],
  "seances": [
-  {
-   "cine": "Le Champo",
-   "salle": "",
-   "date": "2026-12-22",
-   "heure": "11:45",
-   "titre": "Espoir",
-   "annee": "",
-   "duree": "1h28",
-   "cycle": "Drame",
-   "note": "VO",
-   "image": "https://files.offi.fr/evenement/9872/images/120/cb4e75083bd7498c8b823b907c9f39b5.jpg",
-   "url": "https://www.offi.fr/cinema/evenement/espoir-9872.html"
-  },
-  {
-   "cine": "Le Champo",
-   "salle": "",
-   "date": "2026-12-22",
-   "heure": "12:00",
-   "titre": "Le Secret derrière la porte",
-   "annee": "",
-   "duree": "1h38",
-   "cycle": "Drame",
-   "note": "VO",
-   "image": "https://files.offi.fr/evenement/23967/images/120/749f2cb422ab4f3544eaf29562703393.jpg",
-   "url": "https://www.offi.fr/cinema/evenement/le-secret-derriere-la-porte-23967.html"
-  },
-  {
-   "cine": "Le Champo",
-   "salle": "",
-   "date": "2026-12-22",
-   "heure": "13:20",
-   "titre": "Les Fleurs du soleil",
-   "annee": "",
-   "duree": "1h47",
-   "cycle": "Vittorio De Sica",
-   "note": "VO",
-   "image": "https://files.offi.fr/evenement/108816/images/120/d7055b7b6cce716cde38e3d9c3d429c1.jpeg",
-   "url": "https://www.offi.fr/cinema/evenement/les-fleurs-du-soleil-version-restauree-108816.html"
-  },
-  {
-   "cine": "Filmothèque",
-   "salle": "Salle Marilyn",
-   "date": "2026-12-22",
-   "heure": "13:30",
-   "titre": "LA REGLE DU JEU",
-   "annee": "1939",
-   "duree": "1h45",
-   "cycle": "Jean renoir : Hommage au patron",
-   "note": "",
-   "image": "https://lafilmotheque.fr/v4/content/uploads/2017/03/La-règle-du-jeu-480x346.jpg",
-   "url": "https://lafilmotheque.fr/films/la-regle-du-jeu/"
-  },
-  {
-   "cine": "Filmothèque",
-   "salle": "Salle Audrey",
-   "date": "2026-12-22",
-   "heure": "13:30",
-   "titre": "L'ombre d'un doute",
-   "annee": "1943",
-   "duree": "1h48",
-   "cycle": "Rétrospective ALFRED HITCHCOCK",
-   "note": "",
-   "image": "https://lafilmotheque.fr/v4/content/uploads/2018/07/l27ombre-d27un-doute-360x480.jpg",
-   "url": "https://lafilmotheque.fr/films/lombre-dun-doute/"
-  },
-  {
-   "cine": "Le Champo",
-   "salle": "",
-   "date": "2026-12-22",
-   "heure": "14:00",
-   "titre": "1984",
-   "annee": "",
-   "duree": "1h53",
-   "cycle": "Science-fiction",
-   "note": "VO",
-   "image": "https://files.offi.fr/evenement/108663/images/120/5dc90f193f030b50c247bc8f01ebed3d.jpg",
-   "url": "https://www.offi.fr/cinema/evenement/1984-version-restauree-108663.html"
-  },
-  {
-   "cine": "Panthéon",
-   "salle": "",
-   "date": "2026-12-22",
-   "heure": "14:00",
-   "titre": "Les Eléphants dans la brume",
-   "annee": "",
-   "duree": "1h43",
-   "cycle": "Comédie dramatique",
-   "note": "VO",
-   "image": "https://files.offi.fr/evenement/106450/images/120/6b8404e1cee0066bd4c15573937ac767.jpg",
-   "url": "https://www.offi.fr/cinema/evenement/les-elephants-dans-la-brume-106450.html"
-  },
-  {
-   "cine": "Le Champo",
-   "salle": "",
-   "date": "2026-12-22",
-   "heure": "15:20",
-   "titre": "La Ciociara",
-   "annee": "",
-   "duree": "1h41",
-   "cycle": "Vittorio De Sica",
-   "note": "VO",
-   "image": "https://files.offi.fr/evenement/108818/images/120/800b2febb5fcd5c9b2387b4c11c727c4.jpg",
-   "url": "https://www.offi.fr/cinema/evenement/la-ciociara-version-restauree-108818.html"
-  },
-  {
-   "cine": "Filmothèque",
-   "salle": "Salle Audrey",
-   "date": "2026-12-22",
-   "heure": "15:30",
-   "titre": "L'IMPÉRATRICE ROUGE",
-   "annee": "1934",
-   "duree": "1h45",
-   "cycle": "Marlene dietrich : quand la femme prend le pouvoir",
-   "note": "",
-   "image": "https://lafilmotheque.fr/v4/content/uploads/2025/03/IMPERATRICE-ROUGE-affiche-321x480.jpg",
-   "url": "https://lafilmotheque.fr/films/limperatrice-rouge/"
-  },
-  {
-   "cine": "Filmothèque",
-   "salle": "Salle Marilyn",
-   "date": "2026-12-22",
-   "heure": "15:40",
-   "titre": "Haute pègre",
-   "annee": "1932",
-   "duree": "1h23",
-   "cycle": "Rétrospective ERNST LUBITSCH",
-   "note": "",
-   "image": "https://lafilmotheque.fr/v4/content/uploads/2020/02/affiche-HAUTE-PÈGRE-scaled-339x480.jpg",
-   "url": "https://lafilmotheque.fr/films/haute-pegre/"
-  },
-  {
-   "cine": "Panthéon",
-   "salle": "",
-   "date": "2026-12-22",
-   "heure": "16:15",
-   "titre": "La Libertad doble",
-   "annee": "",
-   "duree": "1h40",
-   "cycle": "Drame",
-   "note": "VO",
-   "image": "https://files.offi.fr/evenement/108570/images/120/d512ae19e45ce8b16db4cbdf1a7159a7.jpg",
-   "url": "https://www.offi.fr/cinema/evenement/la-libertad-doble-108570.html"
-  },
-  {
-   "cine": "Épée de Bois",
-   "salle": "",
-   "date": "2026-12-22",
-   "heure": "16:15",
-   "titre": "Les Braves (Coward)",
-   "annee": "",
-   "duree": "2h08",
-   "cycle": "mardi 16h15 : version française sous-titrée",
-   "note": "",
-   "image": "https://files.offi.fr/evenement/108494/images/120/3fc8392c8612dc9aecd1a0ab2bac1b1f.jpg",
-   "url": "https://www.offi.fr/cinema/evenement/les-braves-coward-108494.html"
-  },
-  {
-   "cine": "Épée de Bois",
-   "salle": "",
-   "date": "2026-12-22",
-   "heure": "16:20",
-   "titre": "Winter Break",
-   "annee": "",
-   "duree": "2h13",
-   "cycle": "Comédie dramatique",
-   "note": "VO",
-   "image": "https://files.offi.fr/evenement/95148/images/120/a7f1bfd651eb30fb3b939f0a9ae29364.jpg",
-   "url": "https://www.offi.fr/cinema/evenement/winter-break-95148.html"
-  },
-  {
-   "cine": "Le Champo",
-   "salle": "",
-   "date": "2026-12-22",
-   "heure": "16:30",
-   "titre": "La La Land",
-   "annee": "",
-   "duree": "2h08",
-   "cycle": "Film musical",
-   "note": "VO",
-   "image": "https://files.offi.fr/evenement/63454/images/120/a2550a812db0fbff7fa3ae9d55eedd7b.jpg",
-   "url": "https://www.offi.fr/cinema/evenement/la-la-land-63454.html"
-  },
-  {
-   "cine": "Filmothèque",
-   "salle": "Salle Marilyn",
-   "date": "2026-12-22",
-   "heure": "17:15",
-   "titre": "Le Fabuleux Destin d'Amélie Poulain",
-   "annee": "2001",
-   "duree": "2h00",
-   "cycle": "JEAN-pierre jeunet avant \"changer l'eau des fleurs\"",
-   "note": "",
-   "image": "https://lafilmotheque.fr/v4/content/uploads/2024/02/qfpb9U48YkILO6kHJhL4kQ5dgVC-scaled-320x480.jpg",
-   "url": "https://lafilmotheque.fr/films/le-fabuleux-destin-damelie-poulain/"
-  },
-  {
-   "cine": "Le Champo",
-   "salle": "",
-   "date": "2026-12-22",
-   "heure": "17:15",
-   "titre": "Les Fleurs du soleil",
-   "annee": "",
-   "duree": "1h47",
-   "cycle": "Vittorio De Sica",
-   "note": "VO",
-   "image": "https://files.offi.fr/evenement/108816/images/120/d7055b7b6cce716cde38e3d9c3d429c1.jpeg",
-   "url": "https://www.offi.fr/cinema/evenement/les-fleurs-du-soleil-version-restauree-108816.html"
-  },
-  {
-   "cine": "Filmothèque",
-   "salle": "Salle Audrey",
-   "date": "2026-12-22",
-   "heure": "17:25",
-   "titre": "Enemy",
-   "annee": "2013",
-   "duree": "1h30",
-   "cycle": "DENIS VILLENEUVE AVANT DUNE 3",
-   "note": "",
-   "image": "https://lafilmotheque.fr/v4/content/uploads/2026/12/enemy-affiche-352x480.jpg",
-   "url": "https://lafilmotheque.fr/films/enemy/"
-  },
-  {
-   "cine": "Panthéon",
-   "salle": "",
-   "date": "2026-12-22",
-   "heure": "18:15",
-   "titre": "27 ans et demi",
-   "annee": "",
-   "duree": "1h28",
-   "cycle": "Drame",
-   "note": "",
-   "image": "https://files.offi.fr/evenement/108656/images/120/5fa8d12f88460da23d4a4442ae60184d.jpg",
-   "url": "https://www.offi.fr/cinema/evenement/27-ans-et-demi-108656.html"
-  },
-  {
-   "cine": "Épée de Bois",
-   "salle": "",
-   "date": "2026-12-22",
-   "heure": "18:50",
-   "titre": "Tokyo Godfathers",
-   "annee": "",
-   "duree": "1h30",
-   "cycle": "Animation",
-   "note": "VO",
-   "image": "https://files.offi.fr/evenement/77448/images/120/759e724e12d141f91dd930254f53e08a.jpg",
-   "url": "https://www.offi.fr/cinema/evenement/tokyo-godfathers-77448.html"
-  },
-  {
-   "cine": "Le Champo",
-   "salle": "",
-   "date": "2026-12-22",
-   "heure": "19:00",
-   "titre": "La La Land",
-   "annee": "",
-   "duree": "2h08",
-   "cycle": "Film musical",
-   "note": "VO",
-   "image": "https://files.offi.fr/evenement/63454/images/120/a2550a812db0fbff7fa3ae9d55eedd7b.jpg",
-   "url": "https://www.offi.fr/cinema/evenement/la-la-land-63454.html"
-  },
-  {
-   "cine": "Filmothèque",
-   "salle": "Salle Audrey",
-   "date": "2026-12-22",
-   "heure": "19:10",
-   "titre": "Taxi Driver",
-   "annee": "1976",
-   "duree": "1h55",
-   "cycle": "TAXI DRIVER DE MARTIN SCORSESE EN RéEDITION 4K",
-   "note": "",
-   "image": "https://lafilmotheque.fr/v4/content/uploads/2015/01/affiche-Taxi-Driver-1976-1-346x480.jpg",
-   "url": "https://lafilmotheque.fr/films/taxi-driver/"
-  },
-  {
-   "cine": "Le Champo",
-   "salle": "",
-   "date": "2026-12-22",
-   "heure": "19:20",
-   "titre": "La Ciociara",
-   "annee": "",
-   "duree": "1h41",
-   "cycle": "Vittorio De Sica",
-   "note": "VO",
-   "image": "https://files.offi.fr/evenement/108818/images/120/800b2febb5fcd5c9b2387b4c11c727c4.jpg",
-   "url": "https://www.offi.fr/cinema/evenement/la-ciociara-version-restauree-108818.html"
-  },
-  {
-   "cine": "Filmothèque",
-   "salle": "Salle Marilyn",
-   "date": "2026-12-22",
-   "heure": "19:30",
-   "titre": "Chungking express",
-   "annee": "1994",
-   "duree": "1h43",
-   "cycle": "",
-   "note": "",
-   "image": "https://lafilmotheque.fr/v4/content/uploads/2019/07/CHUNGKING-EXPRESS-AFF-352x480.jpg",
-   "url": "https://lafilmotheque.fr/films/chungking-express/"
-  },
-  {
-   "cine": "Panthéon",
-   "salle": "",
-   "date": "2026-12-22",
-   "heure": "20:00",
-   "titre": "Fjord",
-   "annee": "",
-   "duree": "2h26",
-   "cycle": "Drame",
-   "note": "VO",
-   "image": "https://files.offi.fr/evenement/107399/images/120/a7e7b61e5bd13db23e215ccbc04ae013.jpg",
-   "url": "https://www.offi.fr/cinema/evenement/fjord-107399.html"
-  },
-  {
-   "cine": "Épée de Bois",
-   "salle": "",
-   "date": "2026-12-22",
-   "heure": "20:20",
-   "titre": "Moulin",
-   "annee": "",
-   "duree": "2h14",
-   "cycle": "Historique",
-   "note": "",
-   "image": "https://files.offi.fr/evenement/108208/images/120/7a92f2c96262ea57fef7ca1b7793e0e2.jpg",
-   "url": "https://www.offi.fr/cinema/evenement/moulin-108208.html"
-  },
-  {
-   "cine": "Épée de Bois",
-   "salle": "",
-   "date": "2026-12-22",
-   "heure": "20:45",
-   "titre": "Huit femmes",
-   "annee": "",
-   "duree": "1h43",
-   "cycle": "Drame",
-   "note": "",
-   "image": "https://files.offi.fr/evenement/13526/images/120/1231432357761.jpg",
-   "url": "https://www.offi.fr/cinema/evenement/huit-femmes-13526.html"
-  },
-  {
-   "cine": "Filmothèque",
-   "salle": "Salle Audrey",
-   "date": "2026-12-22",
-   "heure": "21:15",
-   "titre": "Blade Runner 2049",
-   "annee": "2017",
-   "duree": "2h44",
-   "cycle": "DENIS VILLENEUVE AVANT DUNE 3 — L'IA ça vous parle ?",
-   "note": "",
-   "image": "https://lafilmotheque.fr/v4/content/uploads/2017/11/597734.jpg-r_1920_1080-f_jpg-q_x-xxyxx-354x480.jpg",
-   "url": "https://lafilmotheque.fr/films/blade-runner-2049/"
-  },
-  {
-   "cine": "Le Champo",
-   "salle": "",
-   "date": "2026-12-22",
-   "heure": "21:15",
-   "titre": "Mademoiselle",
-   "annee": "",
-   "duree": "2h24",
-   "cycle": "Drame",
-   "note": "VO",
-   "image": "https://files.offi.fr/evenement/62739/images/120/6f98e2a16ee191aea5eed676227d3785.jpg",
-   "url": "https://www.offi.fr/cinema/evenement/mademoiselle-62739.html"
-  },
-  {
-   "cine": "Filmothèque",
-   "salle": "Salle Marilyn",
-   "date": "2026-12-22",
-   "heure": "21:25",
-   "titre": "EYES WIDE SHUT",
-   "annee": "1999",
-   "duree": "2h39",
-   "cycle": "",
-   "note": "",
-   "image": "https://lafilmotheque.fr/v4/content/uploads/2014/03/eyes-wide-shut-321x480.jpg",
-   "url": "https://lafilmotheque.fr/films/eyes-wide-shut/"
-  },
-  {
-   "cine": "Le Champo",
-   "salle": "",
-   "date": "2026-12-22",
-   "heure": "21:25",
-   "titre": "La La Land",
-   "annee": "",
-   "duree": "2h08",
-   "cycle": "Film musical",
-   "note": "VO",
-   "image": "https://files.offi.fr/evenement/63454/images/120/a2550a812db0fbff7fa3ae9d55eedd7b.jpg",
-   "url": "https://www.offi.fr/cinema/evenement/la-la-land-63454.html"
-  },
   {
    "cine": "Le Champo",
    "salle": "",
@@ -419,6 +29,32 @@
    "note": "VO",
    "image": "https://files.offi.fr/evenement/108881/images/120/714fb5740a77622c3ab7f6e3cb4d864f.jpg",
    "url": "https://www.offi.fr/cinema/evenement/les-carnets-dozu-108881.html"
+  },
+  {
+   "cine": "Filmothèque",
+   "salle": "Salle Marilyn",
+   "date": "2026-12-23",
+   "heure": "13:30",
+   "titre": "Ange",
+   "annee": "1937",
+   "duree": "1h31",
+   "cycle": "",
+   "note": "",
+   "image": "https://lafilmotheque.fr/v4/content/uploads/2026/12/ange-340x480.jpg",
+   "url": "https://lafilmotheque.fr/films/ange-2/"
+  },
+  {
+   "cine": "Filmothèque",
+   "salle": "Salle Audrey",
+   "date": "2026-12-23",
+   "heure": "13:30",
+   "titre": "THE MANXMAN",
+   "annee": "1929",
+   "duree": "1h29",
+   "cycle": "",
+   "note": "",
+   "image": "https://lafilmotheque.fr/v4/content/uploads/2022/11/1200px-The_manxman-368x480.jpg",
+   "url": "https://lafilmotheque.fr/films/the-manxman/"
   },
   {
    "cine": "Le Champo",
@@ -486,6 +122,32 @@
    "url": "https://www.offi.fr/cinema/evenement/laffaire-marie-claire-108326.html"
   },
   {
+   "cine": "Filmothèque",
+   "salle": "Salle Marilyn",
+   "date": "2026-12-23",
+   "heure": "15:15",
+   "titre": "L'IMPÉRATRICE ROUGE",
+   "annee": "1934",
+   "duree": "1h45",
+   "cycle": "Marlene dietrich : quand la femme prend le pouvoir",
+   "note": "",
+   "image": "https://lafilmotheque.fr/v4/content/uploads/2025/03/IMPERATRICE-ROUGE-affiche-321x480.jpg",
+   "url": "https://lafilmotheque.fr/films/limperatrice-rouge/"
+  },
+  {
+   "cine": "Filmothèque",
+   "salle": "Salle Audrey",
+   "date": "2026-12-23",
+   "heure": "15:20",
+   "titre": "Fenêtre sur cour",
+   "annee": "1954",
+   "duree": "1h50",
+   "cycle": "Rétrospective ALFRED HITCHCOCK",
+   "note": "",
+   "image": "https://lafilmotheque.fr/v4/content/uploads/2015/08/Fenetre-sur-cour-affiche-480x480.png",
+   "url": "https://lafilmotheque.fr/films/fenetre-sur-cour/"
+  },
+  {
    "cine": "Épée de Bois",
    "salle": "",
    "date": "2026-12-23",
@@ -551,6 +213,32 @@
    "url": "https://www.offi.fr/cinema/evenement/moulin-108208.html"
   },
   {
+   "cine": "Filmothèque",
+   "salle": "Salle Marilyn",
+   "date": "2026-12-23",
+   "heure": "17:10",
+   "titre": "Shutter Island",
+   "annee": "2010",
+   "duree": "2h17",
+   "cycle": "",
+   "note": "",
+   "image": "https://lafilmotheque.fr/v4/content/uploads/2019/11/shutter_island-2-339x480.jpg",
+   "url": "https://lafilmotheque.fr/films/shutter-island/"
+  },
+  {
+   "cine": "Filmothèque",
+   "salle": "Salle Audrey",
+   "date": "2026-12-23",
+   "heure": "17:20",
+   "titre": "A bout de souffle",
+   "annee": "1959",
+   "duree": "1h30",
+   "cycle": "",
+   "note": "",
+   "image": "https://lafilmotheque.fr/v4/content/uploads/2014/07/a-bout-de-souffle-353x480.jpg",
+   "url": "https://lafilmotheque.fr/films/a-bout-de-souffle/"
+  },
+  {
    "cine": "Épée de Bois",
    "salle": "",
    "date": "2026-12-23",
@@ -603,6 +291,32 @@
    "url": "https://www.offi.fr/cinema/evenement/les-carnets-dozu-108881.html"
   },
   {
+   "cine": "Filmothèque",
+   "salle": "Salle Audrey",
+   "date": "2026-12-23",
+   "heure": "19:10",
+   "titre": "Chinatown",
+   "annee": "1974",
+   "duree": "2h10",
+   "cycle": "",
+   "note": "",
+   "image": "https://lafilmotheque.fr/v4/content/uploads/2019/10/Chinatown-affiche-320x480.jpg",
+   "url": "https://lafilmotheque.fr/films/chinatown/"
+  },
+  {
+   "cine": "Filmothèque",
+   "salle": "Salle Marilyn",
+   "date": "2026-12-23",
+   "heure": "19:40",
+   "titre": "Les Anges déchus",
+   "annee": "1995",
+   "duree": "1h39",
+   "cycle": "",
+   "note": "",
+   "image": "https://lafilmotheque.fr/v4/content/uploads/2019/07/FALLEN-ANGELS-AFF-352x480.jpg",
+   "url": "https://lafilmotheque.fr/films/les-anges-dechus/"
+  },
+  {
    "cine": "Épée de Bois",
    "salle": "",
    "date": "2026-12-23",
@@ -653,6 +367,32 @@
    "note": "VO",
    "image": "https://files.offi.fr/evenement/9999/images/120/b9b89daf8135a2945f84a9617944d892.jpg",
    "url": "https://www.offi.fr/cinema/evenement/eternal-sunshine-of-the-spotless-mind-9999.html"
+  },
+  {
+   "cine": "Filmothèque",
+   "salle": "Salle Audrey",
+   "date": "2026-12-23",
+   "heure": "21:20",
+   "titre": "Prisoners",
+   "annee": "2013",
+   "duree": "2h33",
+   "cycle": "",
+   "note": "",
+   "image": "https://lafilmotheque.fr/v4/content/uploads/2024/04/10871222-8132629641821259-345x480.jpg",
+   "url": "https://lafilmotheque.fr/films/prisoners/"
+  },
+  {
+   "cine": "Filmothèque",
+   "salle": "Salle Marilyn",
+   "date": "2026-12-23",
+   "heure": "21:30",
+   "titre": "LOVE STREAMS",
+   "annee": "1983",
+   "duree": "2h20",
+   "cycle": "",
+   "note": "",
+   "image": "https://lafilmotheque.fr/v4/content/uploads/2017/01/affiche_Love-Streams-339x480.jpg",
+   "url": "https://lafilmotheque.fr/films/love-streams/"
   },
   {
    "cine": "Le Champo",
@@ -759,6 +499,32 @@
    "url": "https://www.offi.fr/cinema/evenement/the-shop-around-the-corner-24410.html"
   },
   {
+   "cine": "Filmothèque",
+   "salle": "Salle Marilyn",
+   "date": "2026-12-24",
+   "heure": "13:40",
+   "titre": "Ninotchka",
+   "annee": "1939",
+   "duree": "1h50",
+   "cycle": "Rétrospective ERNST LUBITSCH",
+   "note": "",
+   "image": "https://lafilmotheque.fr/v4/content/uploads/2018/05/aea94dc1e6d1dd330cbc2c4a480934d6-368x480.jpg",
+   "url": "https://lafilmotheque.fr/films/ninotchka/"
+  },
+  {
+   "cine": "Filmothèque",
+   "salle": "Salle Audrey",
+   "date": "2026-12-24",
+   "heure": "13:40",
+   "titre": "THE SKIN GAME",
+   "annee": "1931",
+   "duree": "1h22",
+   "cycle": "",
+   "note": "",
+   "image": "https://lafilmotheque.fr/v4/content/uploads/2022/11/MV5BZjcxNDdhM2MtMTk0YS00ODVkLTgwZTMtMGVhYjUwY2RkNDZmXkEyXkFqcGdeQXVyMDY4MzkyNw@@._V1_FMjpg_UX1000_-331x480.jpg",
+   "url": "https://lafilmotheque.fr/films/the-skin-game/"
+  },
+  {
    "cine": "Le Champo",
    "salle": "",
    "date": "2026-12-24",
@@ -798,6 +564,19 @@
    "url": "https://www.offi.fr/cinema/evenement/les-carnets-dozu-108881.html"
   },
   {
+   "cine": "Filmothèque",
+   "salle": "Salle Audrey",
+   "date": "2026-12-24",
+   "heure": "15:10",
+   "titre": "PAS DE PRINTEMPS POUR MARNIE",
+   "annee": "1964",
+   "duree": "2h10",
+   "cycle": "Rétrospective ALFRED HITCHCOCK",
+   "note": "",
+   "image": "https://lafilmotheque.fr/v4/content/uploads/2022/03/marnie.jpg",
+   "url": "https://lafilmotheque.fr/films/pas-de-printemps-pour-marnie-2/"
+  },
+  {
    "cine": "Épée de Bois",
    "salle": "",
    "date": "2026-12-24",
@@ -809,6 +588,19 @@
    "note": "VO",
    "image": "https://files.offi.fr/evenement/81125/images/120/d6af3958af94415c835d4c23f37f9c88.jpg",
    "url": "https://www.offi.fr/cinema/evenement/si-tu-tends-loreille-81125.html"
+  },
+  {
+   "cine": "Filmothèque",
+   "salle": "Salle Marilyn",
+   "date": "2026-12-24",
+   "heure": "15:50",
+   "titre": "Meurtre mystérieux à Manhattan",
+   "annee": "1993",
+   "duree": "1h48",
+   "cycle": "",
+   "note": "",
+   "image": "https://lafilmotheque.fr/v4/content/uploads/2025/10/91cBqYmYecL._UF10001000_QL80_-293x480.jpg",
+   "url": "https://lafilmotheque.fr/films/meurtre-mysterieux-a-manhattan/"
   },
   {
    "cine": "Épée de Bois",
@@ -863,6 +655,32 @@
    "url": "https://www.offi.fr/cinema/evenement/il-etait-un-pere-94668.html"
   },
   {
+   "cine": "Filmothèque",
+   "salle": "Salle Audrey",
+   "date": "2026-12-24",
+   "heure": "17:40",
+   "titre": "NOSTALGHIA",
+   "annee": "1985",
+   "duree": "2h05",
+   "cycle": "",
+   "note": "",
+   "image": "https://lafilmotheque.fr/v4/content/uploads/2019/03/Nostalghia-affiche-344x480.jpg",
+   "url": "https://lafilmotheque.fr/films/nostalghia/"
+  },
+  {
+   "cine": "Filmothèque",
+   "salle": "Salle Marilyn",
+   "date": "2026-12-24",
+   "heure": "18:00",
+   "titre": "Le Fabuleux Destin d'Amélie Poulain",
+   "annee": "2001",
+   "duree": "2h00",
+   "cycle": "JEAN-pierre jeunet avant \"changer l'eau des fleurs\" — Noël sur grand écran !",
+   "note": "",
+   "image": "https://lafilmotheque.fr/v4/content/uploads/2024/02/qfpb9U48YkILO6kHJhL4kQ5dgVC-scaled-320x480.jpg",
+   "url": "https://lafilmotheque.fr/films/le-fabuleux-destin-damelie-poulain/"
+  },
+  {
    "cine": "Le Champo",
    "salle": "",
    "date": "2026-12-24",
@@ -902,6 +720,19 @@
    "url": "https://www.offi.fr/cinema/evenement/la-la-land-63454.html"
   },
   {
+   "cine": "Filmothèque",
+   "salle": "Salle Audrey",
+   "date": "2026-12-24",
+   "heure": "20:00",
+   "titre": "La Mort aux trousses",
+   "annee": "1959",
+   "duree": "2h16",
+   "cycle": "Rétrospective ALFRED HITCHCOCK",
+   "note": "",
+   "image": "https://lafilmotheque.fr/v4/content/uploads/2015/08/la-mort-aux-trousses-dalfred-hitchcock-la_mort_aux_trousses-aff--350x480.jpg",
+   "url": "https://lafilmotheque.fr/films/la-mort-aux-trousses/"
+  },
+  {
    "cine": "Le Champo",
    "salle": "",
    "date": "2026-12-24",
@@ -913,6 +744,19 @@
    "note": "VO",
    "image": "https://files.offi.fr/evenement/108818/images/120/800b2febb5fcd5c9b2387b4c11c727c4.jpg",
    "url": "https://www.offi.fr/cinema/evenement/la-ciociara-version-restauree-108818.html"
+  },
+  {
+   "cine": "Filmothèque",
+   "salle": "Salle Marilyn",
+   "date": "2026-12-24",
+   "heure": "20:15",
+   "titre": "Certains l'aiment chaud",
+   "annee": "1959",
+   "duree": "1h59",
+   "cycle": "Noël sur grand écran !",
+   "note": "",
+   "image": "https://lafilmotheque.fr/v4/content/uploads/2019/01/SLIH-4K_1SHTVF-copierWEB-321x480.jpg",
+   "url": "https://lafilmotheque.fr/films/certains-laiment-chaud/"
   },
   {
    "cine": "Le Champo",
@@ -939,6 +783,32 @@
    "note": "VO",
    "image": "https://files.offi.fr/evenement/108881/images/120/714fb5740a77622c3ab7f6e3cb4d864f.jpg",
    "url": "https://www.offi.fr/cinema/evenement/les-carnets-dozu-108881.html"
+  },
+  {
+   "cine": "Filmothèque",
+   "salle": "Salle Audrey",
+   "date": "2026-12-25",
+   "heure": "13:30",
+   "titre": "LES 39 MARCHES",
+   "annee": "1935",
+   "duree": "1h21",
+   "cycle": "",
+   "note": "",
+   "image": "https://lafilmotheque.fr/v4/content/uploads/2015/08/les-39-marches-320x480.jpg",
+   "url": "https://lafilmotheque.fr/films/les-39-marches/"
+  },
+  {
+   "cine": "Filmothèque",
+   "salle": "Salle Marilyn",
+   "date": "2026-12-25",
+   "heure": "13:40",
+   "titre": "LES LUMIERES DE LA VILLE",
+   "annee": "1931",
+   "duree": "1h37",
+   "cycle": "Noël sur grand écran !",
+   "note": "",
+   "image": "https://lafilmotheque.fr/v4/content/uploads/2019/11/Affiches-LES-LUMIERES-DE-LA-VILLE-340x480.jpg",
+   "url": "https://lafilmotheque.fr/films/les-lumieres-de-la-ville/"
   },
   {
    "cine": "Le Champo",
@@ -978,6 +848,32 @@
    "note": "VO",
    "image": "https://files.offi.fr/evenement/108881/images/120/714fb5740a77622c3ab7f6e3cb4d864f.jpg",
    "url": "https://www.offi.fr/cinema/evenement/les-carnets-dozu-108881.html"
+  },
+  {
+   "cine": "Filmothèque",
+   "salle": "Salle Audrey",
+   "date": "2026-12-25",
+   "heure": "15:10",
+   "titre": "CLUNY BROWN",
+   "annee": "1946",
+   "duree": "1h40",
+   "cycle": "Rétrospective ERNST LUBITSCH",
+   "note": "",
+   "image": "https://lafilmotheque.fr/v4/content/uploads/2020/01/affiche-pour-site-scaled-340x480.jpg",
+   "url": "https://lafilmotheque.fr/films/la-folle-ingenue/"
+  },
+  {
+   "cine": "Filmothèque",
+   "salle": "Salle Marilyn",
+   "date": "2026-12-25",
+   "heure": "15:20",
+   "titre": "Tokyo Godfathers",
+   "annee": "2003",
+   "duree": "1h33",
+   "cycle": "Noël sur grand écran !",
+   "note": "",
+   "image": "https://lafilmotheque.fr/v4/content/uploads/2026/12/Tokyo-godfathers-affiche-335x480.jpg",
+   "url": "https://lafilmotheque.fr/films/tokyo-godfathers/"
   },
   {
    "cine": "Épée de Bois",
@@ -1032,6 +928,19 @@
    "url": "https://www.offi.fr/cinema/evenement/27-ans-et-demi-108656.html"
   },
   {
+   "cine": "Filmothèque",
+   "salle": "Salle Audrey",
+   "date": "2026-12-25",
+   "heure": "17:00",
+   "titre": "L'Evangile selon Saint Matthieu",
+   "annee": "1964",
+   "duree": "2h17",
+   "cycle": "Noël sur grand écran !",
+   "note": "",
+   "image": "https://lafilmotheque.fr/v4/content/uploads/2018/07/levangile-selon-saint-matthieu-1-360x480.jpg",
+   "url": "https://lafilmotheque.fr/films/levangile-selon-saint-matthieu-2/"
+  },
+  {
    "cine": "Le Champo",
    "salle": "",
    "date": "2026-12-25",
@@ -1043,6 +952,19 @@
    "note": "VO",
    "image": "https://files.offi.fr/evenement/21584/images/120/4cc39e6da111516e358c8ab15780b51a.jpg",
    "url": "https://www.offi.fr/cinema/evenement/printemps-tardif-21584.html"
+  },
+  {
+   "cine": "Filmothèque",
+   "salle": "Salle Marilyn",
+   "date": "2026-12-25",
+   "heure": "17:10",
+   "titre": "EDWARD AUX MAINS D'ARGENT",
+   "annee": "1991",
+   "duree": "1h42",
+   "cycle": "Noël sur grand écran !",
+   "note": "",
+   "image": "https://lafilmotheque.fr/v4/content/uploads/2019/02/Edward_aux_mains_d_argent-affiche.jpg",
+   "url": "https://lafilmotheque.fr/films/edward-aux-mains-dargent/"
   },
   {
    "cine": "Le Champo",
@@ -1110,6 +1032,32 @@
    "url": "https://www.offi.fr/cinema/evenement/les-carnets-dozu-108881.html"
   },
   {
+   "cine": "Filmothèque",
+   "salle": "Salle Marilyn",
+   "date": "2026-12-25",
+   "heure": "19:10",
+   "titre": "La Vie est belle",
+   "annee": "1947",
+   "duree": "2h09",
+   "cycle": "Noël sur grand écran !",
+   "note": "",
+   "image": "https://lafilmotheque.fr/v4/content/uploads/2015/03/affiche-la-vie-est-belle1-340x480.jpg",
+   "url": "https://lafilmotheque.fr/films/la-vie-est-belle/"
+  },
+  {
+   "cine": "Filmothèque",
+   "salle": "Salle Audrey",
+   "date": "2026-12-25",
+   "heure": "19:30",
+   "titre": "Matrix",
+   "annee": "1999",
+   "duree": "2h16",
+   "cycle": "L'IA ça vous parle ?",
+   "note": "",
+   "image": "https://lafilmotheque.fr/v4/content/uploads/2021/12/Matrix-352x480.jpg",
+   "url": "https://lafilmotheque.fr/films/matrix/"
+  },
+  {
    "cine": "Le Champo",
    "salle": "",
    "date": "2026-12-25",
@@ -1136,6 +1084,19 @@
    "url": "https://www.offi.fr/cinema/evenement/carol-59397.html"
   },
   {
+   "cine": "Filmothèque",
+   "salle": "Salle Marilyn",
+   "date": "2026-12-25",
+   "heure": "21:30",
+   "titre": "2001, l'odyssée de l'espace",
+   "annee": "1968",
+   "duree": "2h29",
+   "cycle": "",
+   "note": "",
+   "image": "https://lafilmotheque.fr/v4/content/uploads/2018/05/4306860.jpg-r_1920_1080-f_jpg-q_x-xxyxx-325x480.jpg",
+   "url": "https://lafilmotheque.fr/films/2001-lodyssee-de-lespace/"
+  },
+  {
    "cine": "Le Champo",
    "salle": "",
    "date": "2026-12-25",
@@ -1147,6 +1108,19 @@
    "note": "VO",
    "image": "https://files.offi.fr/evenement/63454/images/120/a2550a812db0fbff7fa3ae9d55eedd7b.jpg",
    "url": "https://www.offi.fr/cinema/evenement/la-la-land-63454.html"
+  },
+  {
+   "cine": "Filmothèque",
+   "salle": "Salle Audrey",
+   "date": "2026-12-25",
+   "heure": "22:00",
+   "titre": "Alien, le huitième passager",
+   "annee": "1978",
+   "duree": "1h57",
+   "cycle": "",
+   "note": "",
+   "image": "https://lafilmotheque.fr/v4/content/uploads/2019/02/Alien-352x480.jpg",
+   "url": "https://lafilmotheque.fr/films/alien-le-huitieme-passager-2/"
   },
   {
    "cine": "Le Champo",
@@ -1201,6 +1175,32 @@
    "url": "https://www.offi.fr/cinema/evenement/le-grand-mechant-renard-autres-contes-64813.html"
   },
   {
+   "cine": "Filmothèque",
+   "salle": "Salle Marilyn",
+   "date": "2026-12-26",
+   "heure": "13:30",
+   "titre": "NUMERO 17",
+   "annee": "1932",
+   "duree": "1h03",
+   "cycle": "",
+   "note": "",
+   "image": "https://lafilmotheque.fr/v4/content/uploads/2022/11/Numero-17-330x480.jpg",
+   "url": "https://lafilmotheque.fr/films/numero-17/"
+  },
+  {
+   "cine": "Filmothèque",
+   "salle": "Salle Audrey",
+   "date": "2026-12-26",
+   "heure": "13:30",
+   "titre": "Le Carrosse d'Or",
+   "annee": "1953",
+   "duree": "1h34",
+   "cycle": "",
+   "note": "",
+   "image": "https://lafilmotheque.fr/v4/content/uploads/2023/05/LE-CAROSSE-DOR-359x480.jpg",
+   "url": "https://lafilmotheque.fr/films/le-carrosse-dor-2/"
+  },
+  {
    "cine": "Le Champo",
    "salle": "",
    "date": "2026-12-26",
@@ -1227,6 +1227,19 @@
    "url": "https://www.offi.fr/cinema/evenement/les-fleurs-du-soleil-version-restauree-108816.html"
   },
   {
+   "cine": "Filmothèque",
+   "salle": "Salle Marilyn",
+   "date": "2026-12-26",
+   "heure": "14:50",
+   "titre": "Fanny et Alexandre",
+   "annee": "1983",
+   "duree": "3h08",
+   "cycle": "Noël sur grand écran !",
+   "note": "",
+   "image": "https://lafilmotheque.fr/v4/content/uploads/2025/03/Fanny_et_Alexandre-356x480.webp",
+   "url": "https://lafilmotheque.fr/films/fanny-et-alexandre/"
+  },
+  {
    "cine": "Panthéon",
    "salle": "",
    "date": "2026-12-26",
@@ -1251,6 +1264,19 @@
    "note": "",
    "image": "https://files.offi.fr/evenement/108208/images/120/7a92f2c96262ea57fef7ca1b7793e0e2.jpg",
    "url": "https://www.offi.fr/cinema/evenement/moulin-108208.html"
+  },
+  {
+   "cine": "Filmothèque",
+   "salle": "Salle Audrey",
+   "date": "2026-12-26",
+   "heure": "15:20",
+   "titre": "The Shop Around the Corner",
+   "annee": "1940",
+   "duree": "1h39",
+   "cycle": "Rétrospective ERNST LUBITSCH",
+   "note": "",
+   "image": "https://lafilmotheque.fr/v4/content/uploads/2018/06/70292-370x480.jpg",
+   "url": "https://lafilmotheque.fr/films/the-shop-around-the-corner/"
   },
   {
    "cine": "Épée de Bois",
@@ -1305,6 +1331,19 @@
    "url": "https://www.offi.fr/cinema/evenement/eternal-sunshine-of-the-spotless-mind-9999.html"
   },
   {
+   "cine": "Filmothèque",
+   "salle": "Salle Audrey",
+   "date": "2026-12-26",
+   "heure": "17:15",
+   "titre": "DEEP END",
+   "annee": "1970",
+   "duree": "1h30",
+   "cycle": "",
+   "note": "",
+   "image": "https://lafilmotheque.fr/v4/content/uploads/2017/12/deep-end1-360x480.jpg",
+   "url": "https://lafilmotheque.fr/films/deep-end/"
+  },
+  {
    "cine": "Épée de Bois",
    "salle": "",
    "date": "2026-12-26",
@@ -1329,6 +1368,19 @@
    "note": "VO",
    "image": "https://files.offi.fr/evenement/81125/images/120/d6af3958af94415c835d4c23f37f9c88.jpg",
    "url": "https://www.offi.fr/cinema/evenement/si-tu-tends-loreille-81125.html"
+  },
+  {
+   "cine": "Filmothèque",
+   "salle": "Salle Marilyn",
+   "date": "2026-12-26",
+   "heure": "18:10",
+   "titre": "House",
+   "annee": "1977",
+   "duree": "1h28",
+   "cycle": "",
+   "note": "",
+   "image": "https://lafilmotheque.fr/v4/content/uploads/2026/08/HOUSE-Affiche-FINAL-353x480.jpg",
+   "url": "https://lafilmotheque.fr/films/house/"
   },
   {
    "cine": "Le Champo",
@@ -1357,6 +1409,19 @@
    "url": "https://www.offi.fr/cinema/evenement/les-carnets-dozu-108881.html"
   },
   {
+   "cine": "Filmothèque",
+   "salle": "Salle Audrey",
+   "date": "2026-12-26",
+   "heure": "19:00",
+   "titre": "SUEURS FROIDES",
+   "annee": "1958",
+   "duree": "2h06",
+   "cycle": "Rétrospective ALFRED HITCHCOCK",
+   "note": "",
+   "image": "https://lafilmotheque.fr/v4/content/uploads/2023/08/sueurs_froides-scaled-322x480.jpg",
+   "url": "https://lafilmotheque.fr/films/sueurs-froides-2/"
+  },
+  {
    "cine": "Panthéon",
    "salle": "",
    "date": "2026-12-26",
@@ -1368,6 +1433,19 @@
    "note": "",
    "image": "https://files.offi.fr/evenement/108656/images/120/5fa8d12f88460da23d4a4442ae60184d.jpg",
    "url": "https://www.offi.fr/cinema/evenement/27-ans-et-demi-108656.html"
+  },
+  {
+   "cine": "Filmothèque",
+   "salle": "Salle Marilyn",
+   "date": "2026-12-26",
+   "heure": "19:50",
+   "titre": "SEVEN",
+   "annee": "1995",
+   "duree": "2h10",
+   "cycle": "Rétrospective DAVID FINCHER",
+   "note": "",
+   "image": "https://lafilmotheque.fr/v4/content/uploads/2024/06/19255605-360x480.jpg",
+   "url": "https://lafilmotheque.fr/films/seven/"
   },
   {
    "cine": "Le Champo",
@@ -1396,6 +1474,19 @@
    "url": "https://www.offi.fr/cinema/evenement/paris-texas-20004.html"
   },
   {
+   "cine": "Filmothèque",
+   "salle": "Salle Audrey",
+   "date": "2026-12-26",
+   "heure": "21:20",
+   "titre": "EYES WIDE SHUT",
+   "annee": "1999",
+   "duree": "2h39",
+   "cycle": "Noël sur grand écran !",
+   "note": "",
+   "image": "https://lafilmotheque.fr/v4/content/uploads/2014/03/eyes-wide-shut-321x480.jpg",
+   "url": "https://lafilmotheque.fr/films/eyes-wide-shut/"
+  },
+  {
    "cine": "Panthéon",
    "salle": "",
    "date": "2026-12-26",
@@ -1420,6 +1511,19 @@
    "note": "VO",
    "image": "https://files.offi.fr/evenement/94521/images/120/8df0323af9bd68b9517e1127a2a24705.jpg",
    "url": "https://www.offi.fr/cinema/evenement/une-femme-dans-le-vent-94521.html"
+  },
+  {
+   "cine": "Filmothèque",
+   "salle": "Salle Marilyn",
+   "date": "2026-12-26",
+   "heure": "22:10",
+   "titre": "Lost in translation",
+   "annee": "2004",
+   "duree": "1h44",
+   "cycle": "",
+   "note": "",
+   "image": "https://lafilmotheque.fr/v4/content/uploads/2019/10/lost-in-translation-affiche.jpg",
+   "url": "https://lafilmotheque.fr/films/lost-in-translation/"
   },
   {
    "cine": "Épée de Bois",
@@ -1500,6 +1604,32 @@
    "url": "https://www.offi.fr/cinema/evenement/si-tu-tends-loreille-81125.html"
   },
   {
+   "cine": "Filmothèque",
+   "salle": "Salle Marilyn",
+   "date": "2026-12-27",
+   "heure": "13:30",
+   "titre": "Haute pègre",
+   "annee": "1932",
+   "duree": "1h23",
+   "cycle": "Rétrospective ERNST LUBITSCH",
+   "note": "",
+   "image": "https://lafilmotheque.fr/v4/content/uploads/2020/02/affiche-HAUTE-PÈGRE-scaled-339x480.jpg",
+   "url": "https://lafilmotheque.fr/films/haute-pegre/"
+  },
+  {
+   "cine": "Filmothèque",
+   "salle": "Salle Audrey",
+   "date": "2026-12-27",
+   "heure": "13:30",
+   "titre": "Une femme disparaît",
+   "annee": "1938",
+   "duree": "1h36",
+   "cycle": "",
+   "note": "",
+   "image": "https://lafilmotheque.fr/v4/content/uploads/2015/08/une-femme-disparait-320x480.jpg",
+   "url": "https://lafilmotheque.fr/films/une-femme-disparait/"
+  },
+  {
    "cine": "Le Champo",
    "salle": "",
    "date": "2026-12-27",
@@ -1550,6 +1680,32 @@
    "note": "",
    "image": "https://files.offi.fr/evenement/108326/images/120/48c050c04db4d4c9e701f38a1d20c039.jpg",
    "url": "https://www.offi.fr/cinema/evenement/laffaire-marie-claire-108326.html"
+  },
+  {
+   "cine": "Filmothèque",
+   "salle": "Salle Marilyn",
+   "date": "2026-12-27",
+   "heure": "15:10",
+   "titre": "LE DOCTEUR JIVAGO",
+   "annee": "1965",
+   "duree": "3h17",
+   "cycle": "Rétrospective DAVID LEAN",
+   "note": "",
+   "image": "https://lafilmotheque.fr/v4/content/uploads/2022/01/docteur-jivago-362x480.jpg",
+   "url": "https://lafilmotheque.fr/films/le-docteur-jivago/"
+  },
+  {
+   "cine": "Filmothèque",
+   "salle": "Salle Audrey",
+   "date": "2026-12-27",
+   "heure": "15:20",
+   "titre": "Shanghai express",
+   "annee": "1932",
+   "duree": "1h22",
+   "cycle": "Marlene dietrich : quand la femme prend le pouvoir",
+   "note": "",
+   "image": "https://lafilmotheque.fr/v4/content/uploads/2026/09/Shanghai-express-affiche-321x480.jpeg",
+   "url": "https://lafilmotheque.fr/films/shanghai-express/"
   },
   {
    "cine": "Épée de Bois",
@@ -1604,6 +1760,19 @@
    "url": "https://www.offi.fr/cinema/evenement/le-gout-du-sake-12221.html"
   },
   {
+   "cine": "Filmothèque",
+   "salle": "Salle Audrey",
+   "date": "2026-12-27",
+   "heure": "16:55",
+   "titre": "Les Oiseaux",
+   "annee": "1963",
+   "duree": "1h59",
+   "cycle": "Rétrospective ALFRED HITCHCOCK",
+   "note": "",
+   "image": "https://lafilmotheque.fr/v4/content/uploads/2015/07/Les-Oiseaux-affiche-verticale-340x480.jpg",
+   "url": "https://lafilmotheque.fr/films/les-oiseaux/"
+  },
+  {
    "cine": "Épée de Bois",
    "salle": "",
    "date": "2026-12-27",
@@ -1630,6 +1799,19 @@
    "url": "https://www.offi.fr/cinema/evenement/la-la-land-63454.html"
   },
   {
+   "cine": "Filmothèque",
+   "salle": "Salle Marilyn",
+   "date": "2026-12-27",
+   "heure": "18:40",
+   "titre": "Douze Hommes en Colère",
+   "annee": "1957",
+   "duree": "1h35",
+   "cycle": "",
+   "note": "",
+   "image": "https://lafilmotheque.fr/v4/content/uploads/2024/01/6ry3ihhtctwr4dgxai8lopls6bs-869-320x480.jpg",
+   "url": "https://lafilmotheque.fr/films/douze-hommes-en-colere/"
+  },
+  {
    "cine": "Le Champo",
    "salle": "",
    "date": "2026-12-27",
@@ -1641,6 +1823,19 @@
    "note": "VO",
    "image": "https://files.offi.fr/evenement/108881/images/120/714fb5740a77622c3ab7f6e3cb4d864f.jpg",
    "url": "https://www.offi.fr/cinema/evenement/les-carnets-dozu-108881.html"
+  },
+  {
+   "cine": "Filmothèque",
+   "salle": "Salle Audrey",
+   "date": "2026-12-27",
+   "heure": "19:10",
+   "titre": "Blade Runner",
+   "annee": "1982",
+   "duree": "1h57",
+   "cycle": "L'IA ça vous parle ?",
+   "note": "",
+   "image": "https://lafilmotheque.fr/v4/content/uploads/2015/10/blade-runner-affiche-341x480.jpg",
+   "url": "https://lafilmotheque.fr/films/blade-runner/"
   },
   {
    "cine": "Panthéon",
@@ -1695,6 +1890,19 @@
    "url": "https://www.offi.fr/cinema/evenement/le-fabuleux-destin-damelie-poulain-97637.html"
   },
   {
+   "cine": "Filmothèque",
+   "salle": "Salle Marilyn",
+   "date": "2026-12-27",
+   "heure": "20:30",
+   "titre": "Chungking express",
+   "annee": "1994",
+   "duree": "1h43",
+   "cycle": "",
+   "note": "",
+   "image": "https://lafilmotheque.fr/v4/content/uploads/2019/07/CHUNGKING-EXPRESS-AFF-352x480.jpg",
+   "url": "https://lafilmotheque.fr/films/chungking-express/"
+  },
+  {
    "cine": "Panthéon",
    "salle": "",
    "date": "2026-12-27",
@@ -1706,6 +1914,19 @@
    "note": "VO",
    "image": "https://files.offi.fr/evenement/15958/images/120/1231432363847.jpg",
    "url": "https://www.offi.fr/cinema/evenement/lost-in-translation-15958.html"
+  },
+  {
+   "cine": "Filmothèque",
+   "salle": "Salle Audrey",
+   "date": "2026-12-27",
+   "heure": "21:20",
+   "titre": "Blade Runner 2049",
+   "annee": "2017",
+   "duree": "2h44",
+   "cycle": "DENIS VILLENEUVE AVANT DUNE 3 — L'IA ça vous parle ?",
+   "note": "",
+   "image": "https://lafilmotheque.fr/v4/content/uploads/2017/11/597734.jpg-r_1920_1080-f_jpg-q_x-xxyxx-354x480.jpg",
+   "url": "https://lafilmotheque.fr/films/blade-runner-2049/"
   },
   {
    "cine": "Le Champo",
@@ -1732,6 +1953,19 @@
    "note": "VO",
    "image": "https://files.offi.fr/evenement/108818/images/120/800b2febb5fcd5c9b2387b4c11c727c4.jpg",
    "url": "https://www.offi.fr/cinema/evenement/la-ciociara-version-restauree-108818.html"
+  },
+  {
+   "cine": "Filmothèque",
+   "salle": "Salle Marilyn",
+   "date": "2026-12-27",
+   "heure": "22:20",
+   "titre": "LA CHINOISE",
+   "annee": "1967",
+   "duree": "1h39",
+   "cycle": "",
+   "note": "",
+   "image": "https://lafilmotheque.fr/v4/content/uploads/2022/09/la-chinoise-357x480.jpg",
+   "url": "https://lafilmotheque.fr/films/la-chinoise/"
   },
   {
    "cine": "Le Champo",
@@ -1786,6 +2020,32 @@
    "url": "https://www.offi.fr/cinema/evenement/noel-blanc-18832.html"
   },
   {
+   "cine": "Filmothèque",
+   "salle": "Salle Marilyn",
+   "date": "2026-12-28",
+   "heure": "13:30",
+   "titre": "Jeune et innocent",
+   "annee": "1937",
+   "duree": "1h20",
+   "cycle": "",
+   "note": "",
+   "image": "https://lafilmotheque.fr/v4/content/uploads/2015/08/jeune-et-innocent-320x480.jpg",
+   "url": "https://lafilmotheque.fr/films/jeune-et-innocent/"
+  },
+  {
+   "cine": "Filmothèque",
+   "salle": "Salle Audrey",
+   "date": "2026-12-28",
+   "heure": "13:30",
+   "titre": "Sérénade à trois",
+   "annee": "1933",
+   "duree": "1h31",
+   "cycle": "Rétrospective ERNST LUBITSCH",
+   "note": "",
+   "image": "https://lafilmotheque.fr/v4/content/uploads/2018/06/serenade-à-trois-339x480.jpg",
+   "url": "https://lafilmotheque.fr/films/serenade-a-trois/"
+  },
+  {
    "cine": "Le Champo",
    "salle": "",
    "date": "2026-12-28",
@@ -1825,6 +2085,32 @@
    "url": "https://www.offi.fr/cinema/evenement/les-carnets-dozu-108881.html"
   },
   {
+   "cine": "Filmothèque",
+   "salle": "Salle Marilyn",
+   "date": "2026-12-28",
+   "heure": "15:00",
+   "titre": "LA FILLE DE RYAN",
+   "annee": "1970",
+   "duree": "3h15",
+   "cycle": "Rétrospective DAVID LEAN",
+   "note": "",
+   "image": "https://lafilmotheque.fr/v4/content/uploads/2022/02/LA-FILLE-DE-RYAN-340x480.jpg",
+   "url": "https://lafilmotheque.fr/films/la-fille-de-ryan/"
+  },
+  {
+   "cine": "Filmothèque",
+   "salle": "Salle Audrey",
+   "date": "2026-12-28",
+   "heure": "15:15",
+   "titre": "La femme et le pantin (The Devil is a Woman)",
+   "annee": "1935",
+   "duree": "1h20",
+   "cycle": "Marlene dietrich : quand la femme prend le pouvoir",
+   "note": "",
+   "image": "https://lafilmotheque.fr/v4/content/uploads/2026/09/FEMME-PANTIN-affiche-321x480.jpg",
+   "url": "https://lafilmotheque.fr/films/la-femme-et-le-pantin-the-devil-is-a-woman/"
+  },
+  {
    "cine": "Épée de Bois",
    "salle": "",
    "date": "2026-12-28",
@@ -1849,6 +2135,19 @@
    "note": "VO",
    "image": "https://files.offi.fr/evenement/108818/images/120/800b2febb5fcd5c9b2387b4c11c727c4.jpg",
    "url": "https://www.offi.fr/cinema/evenement/la-ciociara-version-restauree-108818.html"
+  },
+  {
+   "cine": "Filmothèque",
+   "salle": "Salle Audrey",
+   "date": "2026-12-28",
+   "heure": "16:50",
+   "titre": "Barry Lyndon",
+   "annee": "1975",
+   "duree": "3h05",
+   "cycle": "",
+   "note": "",
+   "image": "https://lafilmotheque.fr/v4/content/uploads/2014/03/barry-lyndon-360x480.jpg",
+   "url": "https://lafilmotheque.fr/films/barry-lyndon/"
   },
   {
    "cine": "Le Champo",
@@ -1916,6 +2215,19 @@
    "url": "https://www.offi.fr/cinema/evenement/moulin-108208.html"
   },
   {
+   "cine": "Filmothèque",
+   "salle": "Salle Marilyn",
+   "date": "2026-12-28",
+   "heure": "18:30",
+   "titre": "LES ENCHAINES",
+   "annee": "1946",
+   "duree": "1h42",
+   "cycle": "Rétrospective ALFRED HITCHCOCK",
+   "note": "",
+   "image": "https://lafilmotheque.fr/v4/content/uploads/2022/03/AF_ENCHAINES_A4_RVB_WEB_MEDIUM-scaled-339x480.jpg",
+   "url": "https://lafilmotheque.fr/films/arizona-junior-2-2-2/"
+  },
+  {
    "cine": "Le Champo",
    "salle": "",
    "date": "2026-12-28",
@@ -1953,6 +2265,32 @@
    "note": "VO",
    "image": "https://files.offi.fr/evenement/108818/images/120/800b2febb5fcd5c9b2387b4c11c727c4.jpg",
    "url": "https://www.offi.fr/cinema/evenement/la-ciociara-version-restauree-108818.html"
+  },
+  {
+   "cine": "Filmothèque",
+   "salle": "Salle Audrey",
+   "date": "2026-12-28",
+   "heure": "20:05",
+   "titre": "Panic Room",
+   "annee": "2002",
+   "duree": "1h53",
+   "cycle": "Rétrospective DAVID FINCHER",
+   "note": "",
+   "image": "https://lafilmotheque.fr/v4/content/uploads/2026/12/AFFICHE.jpg",
+   "url": "https://lafilmotheque.fr/films/panic-room/"
+  },
+  {
+   "cine": "Filmothèque",
+   "salle": "Salle Marilyn",
+   "date": "2026-12-28",
+   "heure": "20:20",
+   "titre": "In The Mood For Love",
+   "annee": "2000",
+   "duree": "1h38",
+   "cycle": "",
+   "note": "",
+   "image": "https://lafilmotheque.fr/v4/content/uploads/2020/10/In-The-Mood-For-Love-Wong-Kar-Wai-354x480.jpg",
+   "url": "https://lafilmotheque.fr/films/in-the-mood-for-love/"
   },
   {
    "cine": "Épée de Bois",
@@ -2020,6 +2358,32 @@
    "url": "https://www.offi.fr/cinema/evenement/recit-dun-proprietaire-94669.html"
   },
   {
+   "cine": "Filmothèque",
+   "salle": "Salle Marilyn",
+   "date": "2026-12-28",
+   "heure": "22:05",
+   "titre": "Taxi Driver",
+   "annee": "1976",
+   "duree": "1h55",
+   "cycle": "TAXI DRIVER DE MARTIN SCORSESE EN RéEDITION 4K",
+   "note": "",
+   "image": "https://lafilmotheque.fr/v4/content/uploads/2015/01/affiche-Taxi-Driver-1976-1-346x480.jpg",
+   "url": "https://lafilmotheque.fr/films/taxi-driver/"
+  },
+  {
+   "cine": "Filmothèque",
+   "salle": "Salle Audrey",
+   "date": "2026-12-28",
+   "heure": "22:10",
+   "titre": "MILLENNIUM MAMBO",
+   "annee": "2001",
+   "duree": "1h45",
+   "cycle": "",
+   "note": "",
+   "image": "https://lafilmotheque.fr/v4/content/uploads/2022/09/MILLENNIUM-Aff-Light-1-339x480.jpg",
+   "url": "https://lafilmotheque.fr/films/millenium-mambo/"
+  },
+  {
    "cine": "Le Champo",
    "salle": "",
    "date": "2026-12-29",
@@ -2070,6 +2434,32 @@
    "note": "VO",
    "image": "https://files.offi.fr/evenement/14852/images/120/5775b990e2887224e0d16228ace457e3.jpg",
    "url": "https://www.offi.fr/cinema/evenement/le-journal-de-bridget-jones-14852.html"
+  },
+  {
+   "cine": "Filmothèque",
+   "salle": "Salle Marilyn",
+   "date": "2026-12-29",
+   "heure": "13:30",
+   "titre": "MEURTRE",
+   "annee": "1931",
+   "duree": "1h48",
+   "cycle": "",
+   "note": "",
+   "image": "https://lafilmotheque.fr/v4/content/uploads/2022/11/ob_134931_meutre-364x480.jpg",
+   "url": "https://lafilmotheque.fr/films/meurtre/"
+  },
+  {
+   "cine": "Filmothèque",
+   "salle": "Salle Audrey",
+   "date": "2026-12-29",
+   "heure": "13:30",
+   "titre": "Le ciel peut attendre",
+   "annee": "1943",
+   "duree": "1h52",
+   "cycle": "Rétrospective ERNST LUBITSCH",
+   "note": "",
+   "image": "https://lafilmotheque.fr/v4/content/uploads/2018/05/le-ciel-peut-attendre.jpg",
+   "url": "https://lafilmotheque.fr/films/le-ciel-peut-attendre/"
   },
   {
    "cine": "Le Champo",
@@ -2137,6 +2527,32 @@
    "url": "https://www.offi.fr/cinema/evenement/la-vie-est-belle-28486.html"
   },
   {
+   "cine": "Filmothèque",
+   "salle": "Salle Marilyn",
+   "date": "2026-12-29",
+   "heure": "15:15",
+   "titre": "Quand Harry rencontre Sally",
+   "annee": "1989",
+   "duree": "1h36",
+   "cycle": "Noël sur grand écran !",
+   "note": "",
+   "image": "https://lafilmotheque.fr/v4/content/uploads/2025/07/Capture-decran-2025-07-18-a-14.43.53-343x480.png",
+   "url": "https://lafilmotheque.fr/films/quand-harry-rencontre-sally/"
+  },
+  {
+   "cine": "Filmothèque",
+   "salle": "Salle Audrey",
+   "date": "2026-12-29",
+   "heure": "15:30",
+   "titre": "La Main au collet",
+   "annee": "1955",
+   "duree": "1h46",
+   "cycle": "Rétrospective ALFRED HITCHCOCK",
+   "note": "",
+   "image": "https://lafilmotheque.fr/v4/content/uploads/2015/08/la-main-au-collet-402x480.jpg",
+   "url": "https://lafilmotheque.fr/films/la-main-au-collet/"
+  },
+  {
    "cine": "Le Champo",
    "salle": "",
    "date": "2026-12-29",
@@ -2174,6 +2590,32 @@
    "note": "VO",
    "image": "https://files.offi.fr/evenement/107399/images/120/a7e7b61e5bd13db23e215ccbc04ae013.jpg",
    "url": "https://www.offi.fr/cinema/evenement/fjord-107399.html"
+  },
+  {
+   "cine": "Filmothèque",
+   "salle": "Salle Marilyn",
+   "date": "2026-12-29",
+   "heure": "17:00",
+   "titre": "Incendies",
+   "annee": "2010",
+   "duree": "2h03",
+   "cycle": "DENIS VILLENEUVE AVANT DUNE 3",
+   "note": "",
+   "image": "https://lafilmotheque.fr/v4/content/uploads/2024/04/da2a0a82b974d4ae9e15fe758e2a1af7-333x480.jpg",
+   "url": "https://lafilmotheque.fr/films/incendies/"
+  },
+  {
+   "cine": "Filmothèque",
+   "salle": "Salle Audrey",
+   "date": "2026-12-29",
+   "heure": "17:30",
+   "titre": "Marie-Antoinette",
+   "annee": "2006",
+   "duree": "2h03",
+   "cycle": "Marie antoinette de sofia coppola en 4k",
+   "note": "",
+   "image": "https://lafilmotheque.fr/v4/content/uploads/2019/10/Marie-antoinette-affiche-1-354x480.jpg",
+   "url": "https://lafilmotheque.fr/films/marie-antoinette/"
   },
   {
    "cine": "Épée de Bois",
@@ -2228,6 +2670,19 @@
    "url": "https://www.offi.fr/cinema/evenement/les-carnets-dozu-108881.html"
   },
   {
+   "cine": "Filmothèque",
+   "salle": "Salle Marilyn",
+   "date": "2026-12-29",
+   "heure": "19:15",
+   "titre": "THELMA ET LOUISE",
+   "annee": "1991",
+   "duree": "2h09",
+   "cycle": "",
+   "note": "",
+   "image": "https://lafilmotheque.fr/v4/content/uploads/2019/05/5492139-360x480.webp",
+   "url": "https://lafilmotheque.fr/films/thelma-et-louise/"
+  },
+  {
    "cine": "Panthéon",
    "salle": "",
    "date": "2026-12-29",
@@ -2239,6 +2694,19 @@
    "note": "",
    "image": "https://files.offi.fr/evenement/108656/images/120/5fa8d12f88460da23d4a4442ae60184d.jpg",
    "url": "https://www.offi.fr/cinema/evenement/27-ans-et-demi-108656.html"
+  },
+  {
+   "cine": "Filmothèque",
+   "salle": "Salle Audrey",
+   "date": "2026-12-29",
+   "heure": "19:45",
+   "titre": "Collatéral",
+   "annee": "2004",
+   "duree": "2h00",
+   "cycle": "",
+   "note": "",
+   "image": "https://lafilmotheque.fr/v4/content/uploads/2020/10/collateral-affiche-360x480.webp",
+   "url": "https://lafilmotheque.fr/films/collateral/"
   },
   {
    "cine": "Le Champo",
@@ -2306,6 +2774,19 @@
    "url": "https://www.offi.fr/cinema/evenement/la-la-land-63454.html"
   },
   {
+   "cine": "Filmothèque",
+   "salle": "Salle Marilyn",
+   "date": "2026-12-29",
+   "heure": "21:35",
+   "titre": "Mulholland Drive",
+   "annee": "2001",
+   "duree": "2h26",
+   "cycle": "",
+   "note": "",
+   "image": "https://lafilmotheque.fr/v4/content/uploads/2014/03/mulholland-drive-360x480.jpg",
+   "url": "https://lafilmotheque.fr/films/mulholland-drive/"
+  },
+  {
    "cine": "Le Champo",
    "salle": "",
    "date": "2026-12-29",
@@ -2317,6 +2798,19 @@
    "note": "VO",
    "image": "https://files.offi.fr/evenement/108816/images/120/d7055b7b6cce716cde38e3d9c3d429c1.jpeg",
    "url": "https://www.offi.fr/cinema/evenement/les-fleurs-du-soleil-version-restauree-108816.html"
+  },
+  {
+   "cine": "Filmothèque",
+   "salle": "Salle Audrey",
+   "date": "2026-12-29",
+   "heure": "22:00",
+   "titre": "SICARIO",
+   "annee": "2015",
+   "duree": "2h02",
+   "cycle": "DENIS VILLENEUVE AVANT DUNE 3",
+   "note": "",
+   "image": "https://lafilmotheque.fr/v4/content/uploads/2024/04/2216167-353x480.jpg",
+   "url": "https://lafilmotheque.fr/films/sicario/"
   }
  ]
 }
